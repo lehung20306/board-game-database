@@ -1,0 +1,5078 @@
+designer_id,name
+1,Karl-Heinz Schmiel
+2,"G. W. ""Jerry"" D'Arcey"
+3,Reiner Knizia
+4,Christian Beierer
+5,Sid Sackson
+6,Robert P. Moore
+7,Martin Wallace
+8,Wolfgang Kramer
+9,Richard Ulrich
+10,Alan R. Moon
+11,Uwe Rosenberg
+12,Klaus Teuber
+13,Reinhard Staupe
+14,Bill Eberle
+15,Jack Kittredge
+16,Bill Norton
+17,Peter Olotka
+18,Stefan Dorra
+19,James Ernest
+20,Richard Garfield
+21,Gérard Delfanti
+22,Gérard Mathieu
+23,Pascal Trigaux
+24,Richard Hamblen
+25,Glenn Rahman
+26,Kenneth Rahman
+27,Christian T. Petersen
+28,Don Greenwood
+29,Jared Scarborough
+30,Robert J. Simpson
+31,Steve Jackson (I)
+32,Roger Burten
+33,Alan Coleman
+34,Vincent A. A. J. Erato
+35,Eamon Bloomfield
+36,Alex Randolph
+37,Charlie Krank
+38,Richard Launius
+39,Sandy Petersen
+40,Lynn Willis
+41,Stephen V. Cole
+42,Ian Livingstone
+43,Richard Borg
+44,Karsten Hartwig
+45,Gerard Mulder
+46,Rick Priestley
+47,Nigel Stillman
+48,Michael Kiesling
+49,Yves Hirschfeld
+50,Gilles Monnet
+51,Doug Kaufman
+52,Robert J. Kuntz
+53,Tom Wham
+54,Wilko Manz
+55,Philippe Keyaerts
+56,Klaus Palesch
+57,Stephen Hand
+58,Dan Campagna
+59,Pascal Bernard
+60,Donald Benge
+61,Richard H. Berg
+62,Mark Simonitch
+63,Franz-Benno Delonge
+64,Francis Tresham
+65,Marcel-André Casasola Merkle
+66,Dirk Henn
+67,Matthew Kirby
+68,Mark Alan Osterhaus
+69,Evan Davis (I)
+70,Craig Besinque
+71,Tom Dalgliesh
+72,Steve Brewster
+73,Lance Gutteridge
+74,Grant Dalgliesh
+75,Evan Jones
+76,Craig Van Ness
+77,Ted Raicer
+78,Doris Matthäus
+79,Frank Nestel
+80,"Larry Harris, Jr."
+81,Michael Gray
+82,Jason B. McAllister
+83,David A. Trampier
+84,Mike Fitzgerald
+85,Kris Burm
+86,Jean du Poël
+87,Dominique Ehrhard
+88,Duccio Vitale
+89,Justin Kemppainen
+90,Paul Peterson
+91,Niek Neuwahl
+92,Simon Knock
+93,Mark McLaughlin
+94,Peter Burley
+95,Darwin Bromley
+96,Wolfgang Lüdtke
+97,Friedemann Friese
+98,Thorsten Gimmler
+99,Michael Schacht
+100,Sylvie Barc
+101,Roger Heyworth
+102,Los Rodriguez
+103,Juan Rodriguez
+104,"Edward Horn, Jr."
+105,Edgar Cayce
+106,Harry Gavitt
+107,George S. Parker
+108,Christwart Conrad
+109,James J. St. Laurent
+110,Reinhold Wittig
+111,Ursula Kramer
+112,Steven Courtemanche
+113,Larry Roznai
+114,Laura Robinson
+115,Paul Toyne
+116,Eric Solomon
+117,Bill Fawcett
+118,David B. Bromley
+119,Hanno Kuhn
+120,Wilfried Kuhn
+121,Albert Lamorisse
+122,Michael I. Levin
+123,David Hoyt
+124,Reiner Stockhausen
+125,Horst-Rainer Rösner
+126,Sergio Aragonés
+127,Ken Whitman
+128,Urs Hostettler
+129,Andreas Seyfarth
+130,Wil Dijkstra
+131,Ben van Dijk
+132,Skaff Elias
+133,Jim Lin
+134,Rudi Hoffmann
+135,Larry Winters
+136,P. Winters
+137,Gary Dicken
+138,Steve Kendall
+139,Phil Kendall
+140,John Cooper
+141,Andrew Looney
+142,John Nephew
+143,Charlie Wiedman
+144,S. Craig Taylor
+145,Lewis Pulsipher
+146,Thomas Lehmann
+147,Eric Goldberg
+148,Ben Grossman
+149,Steve Marsh (I)
+150,Steven Marsh (II)
+151,Vincent Tsao
+152,Nikola Vrtis
+153,Michael S. Matheny
+154,Mick Ado
+155,Derek Carver
+156,Paul Cockburn
+157,Ronald Wettering
+158,Peter Hawes
+159,John Young
+160,Greg Pinder
+161,Harry Rowland
+162,Werner Hodel
+163,Kristin Looney
+164,Ben Knight
+165,Günter Burkhardt
+166,Neal Schlaffer
+167,Klaus Paal
+168,Dan Glimne
+169,Henrik Strandberg
+170,Bernhard Weber
+171,Bruce Harper
+172,J. C. Connors (I)
+173,James B. Wood
+174,Charles Vasey
+175,Philippe Mouchebeuf
+176,Jacques Zeimet
+177,Leo Colovini
+178,Philip C. Barker
+179,Sue Laflin Barker
+180,Richard Bodley Scott
+181,Hartmut Witt
+182,Richard Winter
+183,Willis P. Carpenter
+184,Garrett J. Donner
+185,Mick Uhl
+186,Michael S. Steer
+187,Reinhard Herbert
+188,Tom Kruszewski
+189,Mark Caines
+190,Anthony Watts
+191,Alfred Mosher Butts
+192,Virginia Charves
+193,Bertram Kaes
+194,Gerhard E. Kodys
+195,Masaru Aoki
+196,Carol Wiseley
+197,Neil Zimmerer
+198,Richard Halliwell
+199,Mattiene Moustakas
+200,Charles Phillips
+201,Marsha J. Falco
+202,Phil Orbanes Sr.
+203,Helga Huber
+204,Hermann Huber
+205,Scott Kimball
+206,David Parlett
+207,Henri Sala
+208,Frank DiLorenzo
+209,Stacey Merrill
+210,Jack Montgomery
+211,Ellen Washburne
+212,Norman Washburne
+213,Michael Rieneck
+214,Douglas Seaton
+215,Albrecht Nolte
+216,Scott Peterson
+217,Bruno Faidutti
+218,Oliver Abendroth
+219,Thomas Fackler
+220,Günter Cornett
+221,Tod Gelle
+222,Darrell Hardy
+223,Tom Jolly
+224,Jim Van Verth
+225,Migou Auteurs
+226,Robert Cepo
+227,Nicolas Pilartz
+228,Gordon Barlow
+229,R. S. Erickson
+230,"Thomas F. Erickson, Jr."
+231,Michael Meier-Bachl
+232,Bill Dixon
+233,Bruno Sinigaglio
+234,Jeff London
+235,H. Jean Vanaise
+236,Frederick A. Herschler
+237,Max J. Kobbert
+238,Manfred Burggraf
+239,Dorothy Garrels
+240,Wolf Hoermann
+241,Fritz Ifland
+242,Werner Scheerer
+243,Werner Schlegel
+244,Rob Bontenbal
+245,Robert Abbott
+246,Frank W. Sinden
+247,Nik Sewell
+248,Don Green (I)
+249,Monty Stambler
+250,Ann Stambler
+251,Wolfgang Riedesser
+252,David G. Watts
+253,Jim Musser
+254,Jakob Bonds
+255,Wolfgang Panning
+256,Lenny Glynn
+257,John Prados
+258,Jack Carmichael
+259,Erik Karlsson
+260,Joel Sevelin
+261,Allan B. Calhamer
+262,Heinz Meister
+263,Monte B. Young
+264,Angelo Porazzi
+265,Richard Breese
+266,Aaron Weissblum
+267,Martin Arnold
+268,Armin Müller
+269,Jon Wilkie
+270,Phil Hall
+271,John Harshman
+272,Christine Lehmann
+273,Wolfgang A. Lehmann
+274,Dori Smith
+275,Phillip John Smith
+276,Jean Tarrade
+277,Walter Toncar
+278,Michel Lalet
+279,Laurent Levi
+280,Projekt Team III
+281,Ron Dubren
+282,Peter Steinke
+283,Martin Wieland
+284,Spartaco Albertarelli
+285,Marianna Fulvi
+286,Elena Prette
+287,Angelo Zucca
+288,Jeff Grubb
+289,Jeroen Doumen
+290,Joris Wiersinga
+291,Jon Darbro
+292,Gerd Fenchel
+293,Jens Christopher Ulrich
+294,Gerd Deininger
+295,Andreas Michaelis
+296,Terry Goodchild
+297,Jason Wittman
+298,Courtney F. Allen
+299,Edmond Dujardin
+300,Walter Müller
+301,Klaus Grähnke
+302,Brian Walker
+303,Guido Hoffmann
+304,Torsten Marold
+305,Erno Rubik
+306,Marvin A. Silbermintz
+307,Charlie Bambino
+308,Bill Rose
+309,Tom Wylie
+310,Mark Herman
+311,Bruce Sterten
+312,Brian Snoddy
+313,T. O'Neill
+314,Mirko Marchesi
+315,Frédéric Leygonie
+316,Roberto Fraga
+317,Michael Garton
+318,John McLaughlin
+319,Phil Eklund
+320,Brian Hersch
+321,Serge Laget
+322,Tom Schoeps
+323,Tray Green
+324,Dawn Payn
+325,Randall C. Reed
+326,David Ladyman
+327,Randall Horn
+328,Lester Smith
+329,Brad Stock
+330,Blaise Muller
+331,Wolfgang Werner
+332,Roland Siegers
+333,R. Hunter Gough
+334,Stephen Baker
+335,Frank Chadwick
+336,Alan Emrich
+337,Mark Acres
+338,Edward Curran
+339,Frank Davis
+340,Jervis Johnson
+341,Douglas Malewicki
+342,Robert Harris
+343,Bob Brechin
+344,Brian Degas
+345,"Major P.R. Reid M.B.E., M.C."
+346,Troy Denning
+347,James Stahler
+348,Thorsten Löpmann
+349,Andreas Wetter
+350,Jim Dunnigan
+351,Randy Heller
+352,David L. Smith
+353,Claude Duvernay
+354,Gilbert Obermair
+355,Tim Walsh
+356,Terry White
+357,Rüdiger Dorn
+358,David D'Arcey
+359,Frank Thibault
+360,Hajo Bücken
+361,Thomas M. Divoll
+362,John B. Reilly
+363,Marc-Éric Gervais
+364,Pascale Loiseau
+365,Georges Daniel Volpilhac
+366,Brad Freeman
+367,Kevin Maroney
+368,Ken Rolston
+369,Sean McGuire
+370,Thomas McGuire
+371,Michael S. Dobson
+372,Scott Haring
+373,Warren Spector
+374,Steve Barnes (I)
+375,Dave O'Connor
+376,Steve Utick
+377,Peter Wyche
+378,Alfred Leonardi
+379,Jesper Myrfors
+380,John Scott Tynes
+381,Jim Keifer
+382,Rob Daviau
+383,Bill Sabram
+384,Ephraim Hertzano
+385,James Hlavaty
+386,Michael Seal
+387,Klaus-Jürgen Wrede
+388,Thomas J. Mosbø
+389,Coral J. F. Mosbø
+390,Dan Smith
+391,Peter Wichmann
+392,Jane Ruemmele
+393,John Bohrer
+394,Dean Essig
+395,Fred Buestchler
+396,Bernhard Naegele
+397,Kevin Barrett
+398,Jordan Weisman
+399,Don Wilson
+400,Corné van Moorsel
+401,Martin Schlegel
+402,Andy Lewis
+403,Whit Alexander
+404,Richard Tait
+405,Dick Seitz
+406,Werner Falkhof
+407,Anthony F. Buccini
+408,Redmond A. Simonsen
+409,Pierre Jacquot
+410,Dimitry Davidoff
+411,Andrew Plotkin
+412,Loren Roznai
+413,Michel Matschoss
+414,Alan Roach
+415,Andreas Bartl
+416,Andreas Bernabe
+417,Norbert Grill
+418,Michael Michaels
+419,Anders M. Petersen
+420,Jeff Pickering
+421,Ben VanBuskirk
+422,Frank Branham
+423,Sandi West
+424,Thomas N. Shaw
+425,Greg Benage
+426,Maurice Kanbar
+427,Hagen Dorgathen
+428,Andrew McNeil
+429,Klaus Zoch
+430,Carlo Monticolombi
+431,Johann Rüttinger
+432,Michael Rüttinger
+433,Bruce Nash
+434,Glen Frank
+435,Bruce Shelley
+436,John Hill (I)
+437,Dave Williams (II)
+438,Mike McManaway
+439,Jean-Louis Chantreau
+440,C. LaCroix
+441,Walter Kraul
+442,Claude Weber
+443,Edith Grein-Böttcher
+444,Roger Ford
+445,Chris Bayliss
+446,Rex A. Martin
+447,Kurt Feyerabend
+448,Elke Flogaus
+449,Michael Andersch
+450,Geoffrey Mott-Smith
+451,Rüdiger Koltze
+452,Creede Lambard
+453,Sharleen Lambard
+454,Steve Jackson (II)
+455,Martyn Oliver
+456,Colin Thornton
+457,Bruce Nesmith
+458,Terence Peter Donnelly
+459,Robert E. Hollingsworth
+460,Elbert K. Hollingsworth
+461,Oliver Igelhaut
+462,Gunter Baars
+463,Coleman Charlton
+464,Bruce Neidlinger
+465,Maureen Hiron
+466,Greg Costikyan
+467,Jeff Tidball
+468,Manfred Ludwig
+469,Michael Stackpole
+470,Tom Ring
+471,Richard Onanian
+472,Richard Lambert
+473,Andrew Rilstone
+474,James Wallis
+475,Ellsworth Boyd
+476,Cathy Boyd
+477,Rick Shipley
+478,Justus van Oel
+479,Huib van Winkoop
+480,Michelle Duval
+481,Robert R. Schoch
+482,Jim Geldmacher
+483,Kenneth Johnson
+484,Grace Parker
+485,"Hazel ""Skip"" Bowman"
+486,Tom Braunlich
+487,Jerry Darcy
+488,Chuck Kallenbach
+489,Roland L. Tesh
+490,Antler Productions
+491,Jay Moriarty
+492,Perry Grant
+493,Reuben Klamer
+494,Bill Cooke
+495,Alan Turoff
+496,Anthony E. Pratt
+497,Gary Gabrel
+498,Ronald Hofstätter
+499,Philipp Hugelmann
+500,Boston Logical Society
+501,W. W. Swilling
+502,C. V. Gidlow
+503,Andrea Angiolino
+504,Pier Giorgio Paglia
+505,Joli Quentin Kansil
+506,Holger Martin
+507,Ralf Burkert
+508,David G. D. Hecht
+509,Gary Chalk
+510,Tony Webster
+511,Frédéric Bloch
+512,Philippe des Pallières
+513,Gal Zuckerman
+514,Serge Cahu
+515,Chris Dupuis
+516,Gary Gygax
+517,Larry Kessling
+518,David R. Megarry
+519,S. Schwab
+520,Steve Winter
+521,Peter Sarrett
+522,Arnd Beenen
+523,"Walter E. Johnston, IV"
+524,Mike Cramer
+525,Gene Billingsley
+526,Rodger B. MacGowan
+527,Dan Verssen
+528,S. Spencer
+529,Koichi Ooyama
+530,Harald Bilz
+531,Peter Gutbrod
+532,Mark Sienholz
+533,Charles Darrow
+534,Elizabeth J. Magie (Phillips)
+535,Allen Varney
+536,Frank Kohner
+537,Paul Kohner
+538,Fred Kroll
+539,David G. Royffe
+540,C. Calhoun
+541,Mary Leonardi
+542,Paul S. Weintraub
+543,Dee Pomerleau
+544,Robert G. Markham
+545,Mark Seaman
+546,Peter Neugebauer
+547,Henry Szwarce
+548,Robert Bradley
+549,John Edwards
+550,Earl Doherty
+551,Marvin Glass
+552,Seven Towns
+553,Darrell Simmons
+554,Manlio Manzini
+555,Federico Vellani
+556,Gary Cowley
+557,Dario De Toffoli
+558,Walter Obert
+559,Robert Sun
+560,Jeffrey Breslow
+561,Howard J. Morrison
+562,Rouben Terzian
+563,Mike Elliott
+564,Phil Foglio
+565,Ken Fisher
+566,George Vasilakos
+567,James Cooke Brown
+568,Scott Abbot
+569,Chris Haney
+570,John LaBelle
+571,Thomas Rabideau
+572,Dave Rabideau
+573,Rick Fish
+574,Timothy Moore
+575,Albert A. Nofi
+576,David S. Neft
+577,Dr. Thomas Nicely
+578,Christian Thee
+579,Denys Fisher
+580,Bertell Ollman
+581,Richard Berthold
+582,Robert Haines
+583,Claus A. Harttung
+584,Elliot Rudell
+585,Jim Barnes
+586,Bryan Winter
+587,Kai Haferkamp
+588,John Howarth
+589,Trevor Jones
+590,William W. Connors
+591,David Wise
+592,Angelika Fassauer
+593,Peter Haluszka
+594,Paul J. Gruen
+595,"David ""Zeb"" Cook"
+596,Douglas Niles
+597,Charles S. Roberts
+598,Ross Maker
+599,Dave Wesely
+600,Stephen G. Wilcox
+601,John H. Butterfield
+602,Eric Lee Smith
+603,Geoffrey Hayes
+604,Greg Stafford
+605,David C. Isby
+606,Arnold Hendrick
+607,Andy Jones
+608,Lowell Haynes
+609,Carl Mayer
+610,Ron Gibson
+611,Joseph Reiser
+612,Beth Queman
+613,Gerard Christopher Klug
+614,Jon Southard
+615,Michael Ferch
+616,David G. Martin
+617,Leonard Millman
+618,Joe Bisio
+619,Tom Walczyk
+620,Kevin Zucker
+621,Stefanie Rohner
+622,Christian Wolf
+623,John Gordon
+624,Howard Thompson
+625,Ed Smith
+626,Fred Schachter
+627,Steve Weiss
+628,Craig Sandercock
+629,Howard Barasch
+630,Robert Corbett
+631,Loren K. Wiseman
+632,Sean Hayes
+633,J. Stephen Peek
+634,C. A. N. Neves
+635,Rick Smith
+636,Henry Makow
+637,Chuck Kennedy
+638,Bruce Lund
+639,David McKenzie
+640,Barry Nakazono
+641,Marc W. Miller
+642,William L. Banks
+643,Guillaume Gille-Naves
+644,Didier Jacobée
+645,Oliver Schaaf
+646,Anton Karger
+647,Joseph M. Balkoski
+648,Ed Beach
+649,Volko Ruhnke
+650,Michel Laclos
+651,Liliane Laclos
+652,Paul Sellers
+653,Joe Roznai
+654,Elaine Henninger
+655,Bill Wordelmann
+656,Mike Wilks
+657,Valen Brost
+658,Tom Hoffman
+659,Ken Sommerfield
+660,Johan Anglemark
+661,Jan Jangö
+662,"George T. Henne, Jr."
+663,C. Henry Schulte
+664,Andrew Smith
+665,Bernd Kienitz
+666,Jeff Alexander
+667,Brent Keith
+668,Bryan Reese
+669,David Seay
+670,Mark Wootton
+671,John Zinser
+672,Michael Marra
+673,David Wyman
+674,Peter Grosse
+675,Philip Shoptaugh
+676,Jacques Johan Mogendorff
+677,Richard Fast
+678,Ralph Anspach
+679,Paul Bennett
+680,E. Duchatel
+681,J. P. Postel
+682,Mary Danby
+683,Miles Copeland
+684,Ed Muccini
+685,Dave Yearick
+686,William Stephenson
+687,Robert Doyle
+688,Marco Donadoni
+689,Alain John Fraser-Dackers
+690,Maxwell Graham Gordon
+691,Lester Wynne Jordan
+692,Russell Godwin
+693,Philip Reed
+694,William T. Powers
+695,Teruo Matsumoto
+696,Andy Daniel
+697,Ted Leavitt
+698,Paul Lidberg
+699,Bruce S. Maxwell
+700,Richard J. Trup
+701,James H. McQuaid
+702,Björn Hölle
+703,Masahiro Yamazaki
+704,Robert Goudie
+705,L. Scott Johnson
+706,Mike Nielsen
+707,Walter Zamkauskas
+708,Michael Stern
+709,Theodore Stern
+710,Ray Frigard
+711,Keith Parkinson
+712,Luke Peterschmidt
+713,Mike Tinney
+714,Steve Wieck
+715,Jonathan Tweet
+716,Ron Kent
+717,Duncan Macdonell
+718,Bob Connor
+719,John Califf III
+720,William A. Walker
+721,Andy Chambers
+722,Gavin Thorpe
+723,Takumi Akabane
+724,Tsunekaz Ishihara
+725,Keith Gross
+726,Mark Rein•Hagen
+727,Joshua Gabriel Timbrook
+728,George Hope Verney
+729,Franz Josef Lamminger
+730,Harold Vanderbilt
+731,Don Perrin
+732,Margaret Weis
+733,Robert Taylor
+734,Peter Forbes
+735,Brian Taylor
+736,Rob Anderson
+737,Francis K. Lalumiere
+738,Todd Kurtzer
+739,Tom Moldvay
+740,Michael Price
+741,Philip A. Shreffler
+742,Felix Seeberger
+743,Thomas Thiemeyer
+744,Merle Robbins
+745,"L. Ross Babcock, III"
+746,Sam Lewis
+747,Jeff Barber
+748,Edwin S. Lowe
+749,"Jack B. Slimp, Jr."
+750,Larry Pinsky
+751,Lindsley Schutz
+752,Hal Richman
+753,William Janson Roche
+754,James Trunzo
+755,Tom Trunzo
+756,Thierry Denoual
+757,Jake Thornton
+758,Harry W. First
+759,Brian L. Knipple
+760,Brien J. Miller
+761,Rob Angel
+762,Marc Gascoigne
+763,Eugene H. Munger
+764,A. J. Patterson
+765,Falko Goettsch
+766,Vance von Borries
+767,Jürgen P. Grunau
+768,Peter Ryhiner
+769,Jo Hartwig
+770,Marco Maggi
+771,Francesco Nepitello
+772,Len A. Ranko Associates
+773,Werner Schöppner
+774,Neal Sofge
+775,Michael Wasson
+776,Jean-René Vernes
+777,James Kyle
+778,William V. Niebling
+779,Dominique Tellier
+780,Christiane Knepel
+781,R. Wayne Schmittberger
+782,Jeff Smets
+783,Doug Reuter
+784,Diana Carlston
+785,John W. Mollett
+786,Lewis Waterman
+787,Mordecai Meirowitz
+788,Sir John Suckling
+789,Ken Evoy
+790,"Paul T. Haskell, Jr."
+791,William Henry Storey
+792,Clifford Von Wickler
+793,William Julius Champion Jr.
+794,Leslie Scott
+795,Bernard Tavitian
+796,Keith Meyers
+797,Aldo Ghiozzi
+798,Todd Breitenstein
+799,Kerry Breitenstein
+800,Stephen Tassie
+801,Jürgen Strohm
+802,O. Fairgagnetr
+803,Hervert Vladimir Fuka
+804,Francesco Ricciardi
+805,Andreas Steding
+806,Raymond Edwards
+807,Suzanne Goldberg
+808,Gary Grady
+809,Bill King
+810,Albie Fiore
+811,Dave Wylie
+812,Frank Brandt
+813,Jim Doherty
+814,Ken Garland and Associates
+815,Josef Löflath
+816,Mike Hayes
+817,John Astell
+818,Craig Clark Williamson
+819,Mark Derrick
+820,David Moffat
+821,Bill Payne
+822,Tom Lischke
+823,Mike Reynolds
+824,Craig Browne (I)
+825,Walter Lee
+826,Roy Palmer
+827,Anders Fager
+828,Lars Johansson
+829,B. Dennis Sustare
+830,Dave Clark (I)
+831,Nick Smith (I)
+832,Ran Ackels
+833,Edi Birsan
+834,Paul Brown
+835,John Hart
+836,David Hewitt
+837,John Myler
+838,Kevin Tewart
+839,Julian Courtland-Smith
+840,John Yianni
+841,Edward J. Woods
+842,Gordon A. Barlow
+843,"Harvey ""Hank"" Kramer"
+844,Burt Meyer
+845,Jim Griffin
+846,Barb Roznai
+847,Bruce Alsip
+848,Francis Pacherie
+849,Glenn Drover
+850,Ned Strongin
+851,Howard Wexler
+852,James R. Becker
+853,Julius Cooper
+854,Fredric M. Kuriloff
+855,"Sofronio H. Pasola, Jr."
+856,Dick de Rijk
+857,David A. Fox
+858,Michael Welker
+859,Jack Lawson
+860,Andrew Lawson
+861,Christian Freeling
+862,Matthew Colville
+863,Linda Mosca
+864,Rob Mosca
+865,Chad Irby
+866,John W. Fuseler
+867,Damon Saddler
+868,Eric Poses
+869,Fritz Bronner
+870,John Olsen
+871,Robert L. Sassone
+872,Mike White
+873,Chris White (II)
+874,Brian Edward Reeves
+875,Anton Dresden
+876,Buzz Siler
+877,Michael Mulvihill
+878,Michael Bennighof
+879,Mark Berger
+880,Ralf Menzel
+881,Dan Sanfilippo
+882,Bill Markham
+883,Yurkovic Design Inc.
+884,Manfred Schuling
+885,Christophe Boelinger
+886,Max Gerchambeau
+887,Haim Shafir
+888,F. Murray
+889,Larry Balsamo
+890,Sandra Bergeson
+891,Wayne J. Yee
+892,Keith Budden
+893,Robert C. Lloyd
+894,Ben Leijten
+895,Oliver Rauch
+896,Terry Miller Associates
+897,John Harrington
+898,Paul Randles
+899,Daniel Stahl
+900,David Ray
+901,Marco Fuini
+902,Ed Buffman
+903,Hy Conrad
+904,Isabel Garrett
+905,Forest Brown
+906,David F. Tepool
+907,Wm. John Wheeler
+908,Louis Rexing
+909,Howard R. Garis
+910,Geoffrey Bull
+911,Lee Yih
+912,Joe Angiolillo
+913,Mike Vitale
+914,Igor Polouchine
+915,Chris Lawson
+916,Bruce Hatherley
+917,Erik Yaple
+918,Tonie Courtland-Smith
+919,Brigitte Ditt
+920,Wolfgang Ditt
+921,Ethan Nathan Allen
+922,Charlie Potter
+923,Uli Geissler
+924,Thierry Chapeau
+925,Seth Carus
+926,Russell Vane
+927,Nick Karp
+928,Tony Curtis
+929,Josh Lytle
+930,Stephen McLaughlin
+931,Philip Tavel
+932,Dan Tibbles
+933,Dirk Hanneforth
+934,Tony Merridy
+935,Michael Kuby
+936,John Miller
+937,Bob Kalinowski
+938,Thomas Pauli
+939,Toivo Rovainen
+940,Rich Koehler
+941,Fréderic Moyersoen
+942,Tom McNamara
+943,Scott A. Mednick
+944,A. Robert Moog
+945,Edith Schlichting
+946,Al Newman
+947,Claude Soucie
+948,Ben Hull
+949,Alan Wambold
+950,Mark Miklos
+951,Al Sandrick
+952,Monte Cook
+953,Seth Johnson
+954,Jon Leitheusser
+955,Jeff Quick
+956,Jose Garcia
+957,Robin D. Laws
+958,Patrice Pillet
+959,Paul Murphy
+960,Mark A. Campbell
+961,Phil R. Chase
+962,Alessio Cavatore
+963,Tuomas Pirinen
+964,Peter Corless
+965,Deborah Boss
+966,J. D. Webster
+967,Cory Glaberson
+968,William Kendrick
+969,Frank W. Zenau
+970,Mark Jacobs
+971,Terry Hall
+972,Lou Zocchi
+973,H. Heller
+974,A. P. Nienstaedt
+975,Brad Hessel
+976,Irad B. Hardy
+977,Bill Martinson
+978,Howard E. Paine
+979,Jerry Taylor
+980,Jeffrey Neil Bellinger
+981,James M. Day
+982,Gary C. Morgan
+983,Peter Adolph
+984,Susanne Kummer
+985,A. Eddie Goldfarb
+986,René Soriano
+987,John Spinello
+988,Jim Winslow
+989,Jeffrey W. Berndt
+990,Chris Hornbaker
+991,Jeremy Parish
+992,Robert N. Glass
+993,Bruce H. Graw
+994,Jim Kondrick
+995,Régis Bonnessée
+996,Mikko Koivusalo
+997,Leanna M. Cole
+998,Dieter Danziger
+999,Raymond Lau
+1000,Owen Seyler
+1001,Evan Lorentz
+1002,Jason Robinette
+1003,Paul Nobles
+1004,Matt Robinson
+1005,Jon M. Tuffley
+1006,Amanda Birkinshaw
+1007,Jeannie Burns Hardie
+1008,James Harrison
+1009,Heinrich Glumpler
+1010,Theo Coster
+1011,Ora Coster
+1012,Theora Design
+1013,John Wallis (II)
+1014,Emiliano Sciarra
+1015,Ray Tapio
+1016,Richard Fenwick
+1017,N. Lebon
+1018,Graeme Davis
+1019,David James Ritchie
+1020,J. A. Nelson
+1021,Mike Carr
+1022,Allan Cowan
+1023,Dave Cook (II)
+1024,Eric Life-Putnam
+1025,Don Moffett
+1026,Dick Rustin
+1027,Philippe Thibaut
+1028,Grzegorz Rejchtman
+1029,Piet Hein
+1030,John Nash
+1031,Ray Freeman
+1032,Arne Lauwers
+1033,Big Bocca
+1034,Kazuki Takahashi
+1035,Elisabeth Stambler
+1036,Tom Oleson
+1037,David Williams (I)
+1038,Jeff Siadek
+1039,Bryan Ansell
+1040,Dave Friedrichs
+1041,Wig Graves
+1042,Stephen B. Patrick
+1043,Robert Johannessen
+1044,Timothy B. Brown
+1045,James M. Ward
+1046,Ralf Lehmkuhl
+1047,Steve Kosakowski
+1048,Hank Atkins
+1049,Julian Musgrave
+1050,D. Wayne Hackett
+1051,Walter L. Morgan
+1052,Eric M. Lang
+1053,Herman Haverkort
+1054,Tamara Jannink
+1055,Barry Yearsley
+1056,Bruno Cathala
+1057,David Bush
+1058,Jim Simon
+1059,Anthony Williams
+1060,Mike Selinker
+1061,Jay Titel
+1062,Rob Beyma
+1063,Alexander S. Berg
+1064,William Schaper
+1065,J. H. W.
+1066,Bernd Brunnhofer
+1067,Andrea Meyer
+1068,Mike Nystul
+1069,Alfons Rubbens
+1070,Peter-Paul Joopen
+1071,Trevor Truran
+1072,Riff Conner
+1073,Nathan Phoenix
+1074,Heiner Wöhning
+1075,Steven Schend
+1076,Marc Davis
+1077,Aamir Syed
+1078,Omar Syed
+1079,Jim Deacove
+1080,Jens-Peter Schliemann
+1081,Lynette R. F. Cowper
+1082,Mike McVey
+1083,Matt Wilson (I)
+1084,Jonathan Bjork
+1085,Joe Sengir
+1086,Joseph Assheton Fincher
+1087,R. E. Falco
+1088,Sterling S. Hart
+1089,Stanley Hopkins
+1090,Craig Kinzer
+1091,Dave Long (I)
+1092,Donal (Don) Carlston
+1093,Merv Griffin
+1094,Joe Keller
+1095,Laurence Blackwell
+1096,Andrew S. Berton
+1097,Don Bone
+1098,Gary Gatchel
+1099,Patrick Casey
+1100,John Grant (I)
+1101,Mike Murtha
+1102,Sjaak Griffioen
+1103,Stephan Hess
+1104,Rick Byrd
+1105,Tor Abrahamsen
+1106,Dave Casper
+1107,Eleanor Abbott
+1108,Alan J. Ray
+1109,Kari Mannerla
+1110,David Feldman
+1111,Christopher Wroth
+1112,Gustav Bonds
+1113,George Rohrbacher
+1114,Stephan Riedel
+1115,Peter O'Toole
+1116,Alan Paull
+1117,Rick Soued
+1118,Jeffrey L. Strunk
+1119,Dale Walton
+1120,Joseph Miranda
+1121,Brian Tinsman
+1122,Harry Obst
+1123,Dirk Blennemann
+1124,Don Munro
+1125,Christian Pachis
+1126,Harold E. Hock
+1127,Steve Edmiston
+1128,P. Joseph Shumaker
+1129,Lucien Geelhoed
+1130,Robert Coggins
+1131,Thomas Denmark
+1132,Brian Yu
+1133,Gale D. Jenkins
+1134,Phillip Tanner
+1135,Steve Blease
+1136,Liesbeth Bos
+1137,Wayne Bobette
+1138,Stephen Glenn
+1139,Hal McKinney
+1140,Ralph Baer
+1141,Lenny Cope
+1142,Tyler Kenney
+1143,Anneliese Farkaschovsky
+1144,Mike Petty
+1145,Chuck Foley
+1146,Reyn Guyer
+1147,Neil W. Rabens
+1148,Masatoshi Todokoro
+1149,Larry Bond
+1150,Keiji Kariya
+1151,Hitoshi Yasuda
+1152,Nick Sauer
+1153,Brett G. Murrell
+1154,Kevin G. Nunn
+1155,Bo Jakob Malm
+1156,Carl-Johan R. E. Nilsson
+1157,Jesse Evans
+1158,Rick Young
+1159,Guy Hail
+1160,Alain H. Dawson
+1161,Rhea Zakich
+1162,Hans Raggan
+1163,Michael Rinella
+1164,David Freeman
+1165,Ryan Miller
+1166,Christian Raffeiner
+1167,Helmut Walch
+1168,Stefan Kögl
+1169,Frank Bustamante
+1170,Michael Nickoloff
+1171,Kevin Wilson
+1172,Zach Greenvoss
+1173,Amanda Greenvoss
+1174,Tobias Goslar
+1175,Roland Goslar
+1176,David Mair
+1177,Anthony J. Gallela
+1178,Jeremy Holcomb
+1179,Japji Khalsa
+1180,Laurent Lavaur
+1181,Eric Randall
+1182,Andrew Bryceson
+1183,David Heath
+1184,Jeff Lewis
+1185,Mark H. Walker
+1186,Sven Bergling
+1187,Elizabeth Pacza
+1188,Jim Long
+1189,Robert Kiyosaki
+1190,Keith Dugald (I)
+1191,Steve Pickering
+1192,Rod Miller
+1193,Lee Brimmicombe-Wood
+1194,Martin Marte
+1195,Joe Huber (I)
+1196,Leonard Quam
+1197,Chris Courtiour
+1198,Richard Milner
+1199,Dieter Schmidt
+1200,Jamie Walker
+1201,Mark Ahlquist
+1202,Brian Stormont
+1203,M. Robert Stribula
+1204,Mark Kwasny
+1205,Stefano Cavanè
+1206,Lindel Barker
+1207,Lidwien Steenbrink
+1208,Ken Burnside
+1209,Eric Finley
+1210,Tony Valle
+1211,Ursula Stephan
+1212,Jochen Zeiss
+1213,Jim O'Connor
+1214,Bert Convy
+1215,Burt Reynolds
+1216,Kory Heath
+1217,Walter Moe
+1218,Larry Reiner
+1219,Tara Gallagher
+1220,Bryan Nystul
+1221,Bill Gibbs
+1222,André Perriolat
+1223,Hermann Wernhard
+1224,Arthur Tebbe
+1225,Pitt Crandlemire
+1226,Craig Lyon
+1227,Markus Nikisch
+1228,Mauro de Vita
+1229,Danny S. Parker
+1230,Samuel Blanchard
+1231,Kelly Blanchard
+1232,Craig Oliver
+1233,Jennifer Oliver
+1234,Michael Cieslinski
+1235,Omri Rothschild
+1236,Richard Wright
+1237,Stephen Crane
+1238,Émile Lombard
+1239,Jim Bousman
+1240,Wray Ferrell
+1241,Skott Kilander
+1242,Brian Roe
+1243,Norman Sas
+1244,Brigitte Pokornik
+1245,Jean Bey
+1246,Jérôme Rigal
+1247,Stefano Luperto
+1248,Rob Heinsoo
+1249,Peter Minder
+1250,Helmut Ohley
+1251,Barbro Englesson
+1252,Emanuele Ornella
+1253,Alan Perry
+1254,Michael Perry
+1255,Andrew Parks
+1256,Arty Conliffe
+1257,Vlaada Chvátil
+1258,Thomas Vuarchex
+1259,Pierrick Yakovenko
+1260,Claudia Hely
+1261,Roman Pelek
+1262,Bernd Eisenstein
+1263,Richard de Rijk
+1264,François Haffner
+1265,Lutz Stepponat
+1266,Jens Kappe
+1267,Stuart Johnson
+1268,Alvydas Jakeliunas
+1269,Peter Hansson
+1270,Jochen Schwinghammer
+1271,Adi Golad
+1272,Joe Perez
+1273,Renaud Verlaque
+1274,Adam Conus
+1275,Luke Matthews
+1276,William Grosselin
+1277,Pascal Petit
+1278,Nicolas Raoult
+1279,David E. Whitcher
+1280,Barry Stockinger
+1281,Simon Forrest
+1282,Peggy Brown
+1283,Brian S. Spence
+1284,Perry Moore
+1285,Charles T. Kamps
+1286,Mike Nagel
+1287,Ulrike Catty
+1288,Paul Catty
+1289,Hans Führer
+1290,Maria Führer
+1291,Ernst Führer
+1292,James F. Goff
+1293,Mike Young
+1294,François Bruel
+1295,Merlin Edward Engle
+1296,Hiroaki Suzuki
+1297,Eiji Wakasugi
+1298,Mike Breault
+1299,Dave LaForce
+1300,Rich Banner
+1301,Thomas Rauscher
+1302,Mark Sargent
+1303,Philippe Deweys
+1304,Satoshi Nakamura
+1305,Mike Sager
+1306,Don Arnold (II)
+1307,Sam Clifford
+1308,Thilo Hutzler
+1309,Piero Cioni
+1310,Gwenaël Bouquin
+1311,Ed Wimble
+1312,Dominic Crapuchettes
+1313,Roberto Di Meglio
+1314,Jodi Soares
+1315,Joseph McEvoy
+1316,Luca Coppola
+1317,Silvano Sorrentino
+1318,Ken Dunn
+1319,Gord!
+1320,Mary Ellroy
+1321,Christian Heuser
+1322,Priit Isok
+1323,Asko Künnap
+1324,David A. Powell
+1325,Pepe Pineda
+1326,Len Stubenfoll
+1327,Tyler Bielman
+1328,Charlie Catino
+1329,Robert Fuhrer
+1330,Sano Takeshi
+1331,Eric Hotz
+1332,Laurent Escoffier
+1333,David Franck
+1334,Ty Douds
+1335,Claude Leroy
+1336,Omar DeWitt
+1337,Bob Jervis
+1338,Olle Johansson
+1339,Bob Pollard
+1340,Bruce Glassco
+1341,Bill McQuillan
+1342,Teeuwynn Woodruff
+1343,Curt Covert
+1344,Jean-François Lassonde
+1345,Grant Wylie
+1346,Mike Wylie
+1347,Roland Romell
+1348,Jeff Colthorpe
+1349,Barry Hobbs
+1350,Ed Moitoso
+1351,Mark Sutcliffe
+1352,Norbert Proena
+1353,Koichi Yamazaki
+1354,Tom Quinn
+1355,Ted Quinn
+1356,Mark Sherry
+1357,Czarnè
+1358,Nathan Abrashoff
+1359,Daniel Strain
+1360,Michail Antonow
+1361,David Pubrat
+1362,Detlef Wendt
+1363,Alan D. Ernstein
+1364,Ty Bomba
+1365,Phil Yates
+1366,Murray Eskenazi
+1367,Peter Lee
+1368,Bill Slavicsek
+1369,Rob Watkins
+1370,Chris Childs
+1371,Tony Richardson
+1372,Chris Carlson
+1373,Monte Mattson
+1374,Gerardo Iula
+1375,Marisa Pena
+1376,Roy Parsons
+1377,Katie Parsons
+1378,Anne W. Abbott
+1379,William Sariego
+1380,Benjamin Burkhardt
+1381,Dan Mings
+1382,Carl Willner
+1383,Erik Nielsen
+1384,Dana Lombardy
+1385,Art Lupinacci
+1386,Scott Anderson
+1387,Forrest-Pruzan Creative
+1388,Keith Avallone
+1389,W. A. Thomas
+1390,Jean-Marie Albert
+1391,Matthew McLachlan
+1392,Ken Stevens
+1393,Joyce Johnson
+1394,Colleen McCarthy-Evans
+1395,Tord Hasselquist
+1396,Dietmar Keusch
+1397,Michael Mullins
+1398,Justin Walsh
+1399,Bill Crenshaw
+1400,Seth Blaine
+1401,Ananda Gupta
+1402,Jason Matthews
+1403,Michelle Schanen
+1404,Rich Hasenauer
+1405,Rick Loomis
+1406,Richard Heffer
+1407,Mike Siggins
+1408,Don Beyer
+1409,Ray Eifler
+1410,Steve Gross
+1411,Joe Alread
+1412,Michael Girard
+1413,Kendrick Summers
+1414,Stephan Barry
+1415,Robert Labrie
+1416,Thomas Jansen
+1417,M. Alexander Jurkat
+1418,Peter Eggert
+1419,Tobias Stapelfeldt
+1420,Keith Baker
+1421,Aldo Pasetti
+1422,Mike Hutton
+1423,Cyril Demaegd
+1424,Steve Kingsbury
+1425,Craig V. McKee
+1426,Richard Sivél
+1427,Dennis A. Spors
+1428,Robert Dougherty
+1429,Chad Ellis
+1430,Darwin Kastle
+1431,Croc
+1432,Christoffer Krämer
+1433,Ching H. Lee
+1434,Cliff Bohm
+1435,Geoff Bottone
+1436,Colleen Skadl
+1437,Edward Fear
+1438,Mike Hummel
+1439,Matt Hyra
+1440,Daniel Mandel
+1441,Patrick Sullivan (II)
+1442,Thomas Liesching
+1443,Louis Abraham
+1444,Karl Lepp
+1445,Julianne Lepp
+1446,Gordon Lamont
+1447,Fraser Lamont
+1448,Pete Haines
+1449,Thomas Prowell
+1450,Matthew Sprange
+1451,Mike Nudd
+1452,Friedhelm Krahwinkel
+1453,Tushar Gheewala
+1454,Docteur Mops
+1455,Hans van Tol
+1456,Don Cornish
+1457,Howard Nelson Moore
+1458,Rolfe L. Pottberg
+1459,Peter Prinz
+1460,Jens Drögemüller
+1461,Lorenz Kutschke
+1462,Mario Papini
+1463,Jonas Jepson
+1464,Wesly Gibs
+1465,Les Jeux Jennick
+1466,Michael A. Brown
+1467,Kylie Copenhagen
+1468,Tim Armstrong (I)
+1469,Steve Newhouse
+1470,Tetsuya Nakamura
+1471,Sebastian Jakob
+1472,Michael Palm
+1473,Kyle Weinandy
+1474,Fade Manley
+1475,Giles Schildt
+1476,Aaron Pavao
+1477,Salvatore Pierucci
+1478,Matt Burchfield
+1479,Toshio Kobayashi
+1480,Will Creech
+1481,J. C. Lira
+1482,Thomas Bisgaard
+1483,Mark Forsyth
+1484,Steffen Mühlhäuser
+1485,Matthieu d'Epenoux
+1486,Odet L'Homer
+1487,Susumu Kawasaki
+1488,Steven Kimball
+1489,Henry Stern
+1490,Adam Starkweather
+1491,Adam Mnich
+1492,Ignacy Trzewiczek
+1493,B. S. Randle
+1494,François Blanc
+1495,Paul Wickens
+1496,David Dockter
+1497,Bowen Simmons
+1498,Kevin McPartland
+1499,Eligio Cazzato
+1500,Jun Tajima
+1501,Alessandro Saragosa
+1502,Mario Seabra
+1503,Stefan Feld
+1504,Harald Lieske
+1505,Carey Grayson
+1506,Randy Nash
+1507,Nicolas Normandon
+1508,Wendy L. Harris
+1509,Luke Hooper
+1510,Michael Larson
+1511,Del Segura
+1512,Tom McMurchie
+1513,Miranda Evarts
+1514,Nikki Lim
+1515,Segundo Santos
+1516,Edouard Lucas
+1517,Paul Micarelli
+1518,Vera Baumeister
+1519,James Miller (I)
+1520,JonMichael Rasmus
+1521,John Sams
+1522,Sean Weitner
+1523,Brett M. Seymour
+1524,Brian Wilk
+1525,Klaus Miltenberger
+1526,Marco Broglia
+1527,Jeff Horger
+1528,Shane Small
+1529,Shaun Cranford
+1530,Monte Moore
+1531,Kevin Wylie
+1532,Karol Borsuk
+1533,A. B. J. Lawson
+1534,Erik Smith
+1535,Scott Smith (I)
+1536,Richard D. Reece
+1537,Richard Baker
+1538,Paul Barclay
+1539,Aaron Forsythe
+1540,Devin Low
+1541,Thomas Odenhoven
+1542,Kolja Sparrer
+1543,Jerry Dziuba
+1544,Jason Carl
+1545,Andy Collins
+1546,David Noonan
+1547,Jason Hawkins
+1548,Antje Graf
+1549,Ted Cheatham
+1550,Tim De Rycke
+1551,Sander Vernyns
+1552,Alison Frane
+1553,Enrico Pesce
+1554,Federica Rinaldi
+1555,Ben Crenshaw
+1556,Chris Pallace
+1557,William Attia
+1558,Fabrizio Bonifacio
+1559,Riccardo Crosa
+1560,Massimiliano Enrico
+1561,Chiara Ferlito
+1562,Tim Uren
+1563,Holger Bösch
+1564,Mike Foley (I)
+1565,Barron Vangor Toth
+1566,Max Michael
+1567,Paul Van Hove
+1568,Liesbeth Vanzeir
+1569,Steve Gilbert
+1570,Ben Christenson
+1571,Patrick Christenson
+1572,Marcus Giegerich
+1573,Scott Garner
+1574,Brook Villa
+1575,Lori Dieda
+1576,Lisa Steenson
+1577,Deborah Robinson
+1578,Dan Levy
+1579,Stefan Risthaus
+1580,Thomas H. Jung
+1581,Jack Darwid
+1582,Ludovic Maublanc
+1583,Olivier Warnier
+1584,K. C. Humphrey
+1585,Robb Earnest
+1586,Jeremy Fifer
+1587,Matthew Rivaldi
+1588,Jeff Widderich
+1589,Justin Oh
+1590,Randall Thompson
+1591,Marek Mydel
+1592,Michał Stachyra
+1593,Piotr Stankiewicz
+1594,Maciej Zasowski
+1595,Mario Coopmann
+1596,Maxim Istomin
+1597,Ivan Popov
+1598,Mac Gerdts
+1599,Ben Cichoski
+1600,Cory Jones
+1601,Brian M. Kibler
+1602,Matt Place
+1603,Drew Walker (I)
+1604,Andrew Wolf
+1605,Knut Happel
+1606,Murray Heasman
+1607,Ethan Pasternack
+1608,Brook Willeford
+1609,Jason Soles
+1610,Rob Stoddard
+1611,Craig Zipse
+1612,Larry Levy
+1613,Charlotte Töpert
+1614,Tomas Flodén
+1615,Ed Carter
+1616,Carl Chudyk
+1617,Alessandro Zucchini
+1618,John Zaruba
+1619,Kirsten Becker
+1620,Gaetano Evola
+1621,Rosanna Leocata
+1622,Daniel Ahlm
+1623,Linus Engström
+1624,Ola Janson
+1625,Christian Johansson
+1626,Erik Lundström
+1627,Jesper Moberg
+1628,Christoffer Nilsson
+1629,Magnus Persson
+1630,Johan Salomonsson
+1631,Peter Svärd
+1632,John Coussis
+1633,Christian Fiore
+1634,Anselm Ostertag
+1635,Helge Ostertag
+1636,Johannes Ackva
+1637,Max Gabrian
+1638,Guido Eckhof
+1639,Martin Götz
+1640,Ulrich Weyel
+1641,Martin Tremblay
+1642,Rory O'Connor
+1643,Fabio Attoli
+1644,Antonio Dessi
+1645,Michael Feldkötter
+1646,"Leonhard ""Lonny"" Orgler"
+1647,Tadaaki Kawahito
+1648,Bernhard Lach
+1649,Uwe Rapp
+1650,Steven Camphausen
+1651,Jeppe Jorgensen
+1652,Rune Jorgensen
+1653,Jakob Keller
+1654,Morten Primdal
+1655,Fran F G
+1656,Didier Dhorbait
+1657,Paul Edward Cooper
+1658,Donald McNeill
+1659,Simon Hunt
+1660,Alfredo Genovese
+1661,Doug McNair
+1662,Chad Jensen
+1663,Gutier Lusquiños Rodríguez
+1664,Carlos Torres
+1665,Michał Oracz
+1666,Paul Sturgis
+1667,Jennifer Sturgis
+1668,Dan Baden
+1669,Shane Lacy Hensley
+1670,Andrei Burago
+1671,Tim Taylor
+1672,Nicolas Oury
+1673,Morgan Dontanville
+1674,Zachary William Anderson
+1675,Michael Resch
+1676,Karen Seyfarth
+1677,Susan Anderson
+1678,Maja Dorn
+1679,Acchittocca
+1680,Flaminia Brasini
+1681,Virginio Gigli
+1682,Antonio Tinto
+1683,Pierre Cléquin
+1684,Corey Konieczka
+1685,Sérgio Halaban
+1686,André Zatz
+1687,Frank Schaubrenner
+1688,Sébastien Pauchon
+1689,William Jacobson
+1690,Amanda Kohout
+1691,Stephen C. Jackson
+1692,John B. Firer
+1693,David Jiterman
+1694,Ugo Di Meglio
+1695,Sergio Guerri
+1696,Dominique Bodin
+1697,Ron Draker
+1698,Seth Jaffee
+1699,Richard James
+1700,Ted Alspach
+1701,Saverio Robberto
+1702,Domenico Troia
+1703,Jason Schneider
+1704,John Goodenough
+1705,Nate French
+1706,Professor I-Chen Wu
+1707,Robert Bushnell
+1708,Don Scott
+1709,Fabio Del Rio
+1710,Paolo Del Rio
+1711,Ceil Anderson
+1712,Kathy Assell
+1713,Design Edge
+1714,Inka Brand
+1715,Markus Brand
+1716,Dove Byrne
+1717,Jason Conkey
+1718,Heinz-Georg Thiemann
+1719,Gil Druckman
+1720,A. Weiner
+1721,Christian Martinez
+1722,Adam Ritchey
+1723,Joe Haus
+1724,Alexei Othenin-Girard
+1725,Brian Stock
+1726,Yasutaka Ikeda
+1727,Russell Ginns
+1728,Jeb Havens
+1729,Shaun Derrick
+1730,Wolfgang Dirscherl
+1731,Makoto Nakajima
+1732,Phil Fry
+1733,Nick Kellet
+1734,René Wiersma
+1735,Ernesto Sassot
+1736,Ian D. Wilson
+1737,Matthew Meadows
+1738,Jean-Michel Maman
+1739,Michael Dreiling
+1740,Mark Goadrich
+1741,Peter Morrison
+1742,Paul Rohrbaugh
+1743,Westley Ciaramella
+1744,Keith Millman
+1745,Don Herndon
+1746,Neil Randall
+1747,Flaster Siskin
+1748,Malcolm Bisiker
+1749,C. Courtland-Smith
+1750,Stefán Friðriksson
+1751,Reynir Harðarson
+1752,Pétur Örn Þórarinsson
+1753,Kevin Brusky
+1754,Rich Burlew
+1755,Alain Chabat
+1756,Ami Shapiro
+1757,Pierre Canuel
+1758,Janice Ritter
+1759,Andrew Sheerin
+1760,Andrew Tompkins
+1761,C. Aaron Kreader
+1762,Alain Orban
+1763,Stefan Stadler
+1764,Oliver Harrison
+1765,Mike Roy
+1766,Takashi Ishida
+1767,Chris Nelson
+1768,Sébastien Gigaudaut
+1769,David Rakoto
+1770,Sebastian Bleasdale
+1771,Steve Zamborsky
+1772,Uwe Eickert
+1773,Nicolas Fructus
+1774,Florent Maudoux
+1775,Adrian Smith
+1776,Kevin Walker
+1777,Alessia Zambonin
+1778,Roy Wilcox
+1779,Anima Studio
+1780,Dylan Mayo
+1781,Ken Pilcher
+1782,Keith Tralins
+1783,Matt Calkins
+1784,J. H. G. Hendriks
+1785,Pascal Reymond
+1786,Calie Esterhuyse
+1787,Guillaume Blossier
+1788,Didier Poli
+1789,Kasper Aagaard
+1790,Christian Marcussen
+1791,Michael Miller (I)
+1792,David Raabe
+1793,Paolo Mori
+1794,Bum van Willigen
+1795,Elwood Thomas Baker
+1796,Charles Graham Baker
+1797,Michael Adams
+1798,Susan McKinley Ross
+1799,Arnaud Urbon
+1800,Ludovic Vialla
+1801,Greg Lam
+1802,Tom Herrschaft
+1803,Jim Snyder
+1804,Terry Simo
+1805,Hervé Marly
+1806,Scott de Brestian
+1807,David Huston
+1808,Jon Huston
+1809,Jonathan Mauro
+1810,Elegwen O'Maoileoin
+1811,Richard Pulis
+1812,Wayne Pulis
+1813,Lukas Zach
+1814,Soren Johnson
+1815,Sid Meier
+1816,Kinetic
+1817,KniffDesign
+1818,Jürgen Kohl
+1819,Kris Gould
+1820,Chris Janiec
+1821,Boyan Radakovich
+1822,Alex Rockwell
+1823,Darren Emge
+1824,Gilad Yarnitzky
+1825,Adrian Dinu
+1826,Jan Daněk
+1827,Jiří Daněk
+1828,Jan Dřevíkovský
+1829,Filip Kozák
+1830,Kryštof Kozák
+1831,Jan Kozák
+1832,Thomas Ewert
+1833,Ted Torgerson
+1834,Carlos B. García Aparício
+1835,Friedemann de Pedro
+1836,Malcolm Braff
+1837,Christian Lemay
+1838,Andrea Chiarvesio
+1839,Luca Iennaco
+1840,Alfred Viktor Schulz
+1841,Martin Ebel
+1842,Rena Nathanson
+1843,Abe Nathanson
+1844,Carlo A. Rossi
+1845,Rob Elliot
+1846,Adam West
+1847,Mauricio Vismona
+1848,Mauricio Miyaji
+1849,Fabiano Onça
+1850,Bryan Johnson
+1851,Graham Davey
+1852,Dominic Murray
+1853,Jeremy Vetock
+1854,Hiram Johnson
+1855,Arturo Garcia
+1856,Christian Leonhard
+1857,John Poniske
+1858,Markus Lübke
+1859,Donald Meyer
+1860,Myles Christensen
+1861,Vincent Everaert
+1862,Arthur Drescher
+1863,Peter Schackert
+1864,Yukihiro Kuroda
+1865,Scott Slomiany
+1866,Jacob Davenport
+1867,Phil Walker-Harding
+1868,Manfred Grabmeier
+1869,John Foley
+1870,Kai Jensen
+1871,Andreas Pelikan
+1872,Olivier Revenu
+1873,Yehuda Berlinger
+1874,Barry W. Doyle
+1875,Adrian Markowski
+1876,Salva Martínez
+1877,María José Platero
+1878,Torsten Landsvogt
+1879,Gabriele Mari
+1880,Matthew Ward
+1881,Steve Dixon
+1882,Shawn Rife
+1883,Yann and Clem
+1884,Nico Carroll
+1885,Daniel Clark (I)
+1886,Michael Hurley
+1887,Domenico Di Giorgio
+1888,Heinz Wüppen
+1889,Jason C. Hill
+1890,Kim Kanger
+1891,John Best
+1892,Christian Tiggemann
+1893,Sean Brown
+1894,Laurent Pouchain
+1895,Peer Sylvester
+1896,Antony Brown
+1897,Scott Caputo
+1898,Henrik Morast
+1899,Jeffrey D. Allers
+1900,Mark Anticole
+1901,Matthew Anticole
+1902,Bruce Whitehill
+1903,Jean Rivaldi
+1904,Dave Chalker
+1905,Matt Leacock
+1906,Doug Eckhart
+1907,Andrea Sfiligoi
+1908,Magdalena Madej-Reputakowska
+1909,Maciej Reputakowski
+1910,Chris Cieslik
+1911,Michele Quondam
+1912,Robert F. Watson
+1913,Dean Conrad
+1914,John Streets
+1915,Grégory Kirszbaum
+1916,Pascale Wurch
+1917,Antonio Catalán
+1918,Ángel Paredes
+1919,Manuel J. Sueiro
+1920,Jussi Autio
+1921,Giancarlo Fioretti
+1922,Henrik Berg
+1923,Åse Berg
+1924,Elliot Hogg
+1925,Simon Hall
+1926,Terry Shaw
+1927,Malte aus dem Siepen
+1928,Kazuhito Miyaki
+1929,Yusuke Watanabe
+1930,Artur Górski
+1931,Vladimír Suchý
+1932,Peter Bogdasarian
+1933,Bart Van Dijk
+1934,David Gómez Relloso
+1935,Martyn F
+1936,Alex Medeiros
+1937,Cole Medeiros
+1938,Seiemon Nunoura
+1939,Dan Manfredini
+1940,Wade Broadhead
+1941,Folker Jung
+1942,Fanny Cherpe
+1943,Olivier Mercier
+1944,Ian Cooper (I)
+1945,Małgorzata Majkowska
+1946,Tomasz Z. Majkowski
+1947,Geoff Girouard
+1948,José Carlos de Diego Guerrero
+1949,Ellen Maria Ernst
+1950,Kira Verena Samol
+1951,Matthew Hall
+1952,Magdalene Vrijland
+1953,Jesper Bülow
+1954,Frank Dyksterhuis
+1955,Mark Wood
+1956,Koushi Kondou
+1957,Will Hindmarch
+1958,Emmanuel Beltrando
+1959,Danny Holte
+1960,Christoph Cantzler
+1961,Anja Wrede
+1962,Salvatore Vasta
+1963,Antoine Bauza
+1964,Oded Grajew
+1965,Gerald Reiss
+1966,Roberto Schussel
+1967,Valdir Rovai
+1968,Josh Cappel
+1969,Adam Gertzbein
+1970,Carl de Visser
+1971,Jarratt Gray
+1972,Dylan Kirk
+1973,Bryan R. Lovell
+1974,Jeremiah Lee
+1975,Mike Chaney
+1976,Ken Cliffe
+1977,Satish Pillalamarri
+1978,Mike Belles
+1979,Scott Nicholson
+1980,Nigel Buckle
+1981,Cameron Browne
+1982,Zev Shlasinger
+1983,Duncan Huffman
+1984,Doug Seacat
+1985,Hartmut Kommerell
+1986,Sergey Machin
+1987,Steve Finn
+1988,Wilfried Lepuschitz
+1989,Arno Steinwender
+1990,Holger Lanz
+1991,John Fiorillo
+1992,Justin Gary
+1993,Anthony Shaheen
+1994,Javier Romero
+1995,Din Li Tsan
+1996,Eric Drever
+1997,Matthew Stipes
+1998,Alberto Menoncin
+1999,Silvio Negri-Clementi
+2000,Philip duBarry
+2001,Catherine Rondeau
+2002,Joshua J. Frost
+2003,KayaK
+2004,Dugald Keith (II)
+2005,Adam Kałuża
+2006,Eliot Brown
+2007,Vincent Milosevich
+2008,Giuseppe Baù
+2009,Joshua Gerald Balvin
+2010,Rick Heli
+2011,Jacques Bariot
+2012,Thomas Cauët
+2013,Guillaume Montiage
+2014,Gianluca Santopietro
+2015,Susanne Galonska
+2016,Shane Steely
+2017,Jared Tinney
+2018,Aaron Watson
+2019,Daniel Hodges (I)
+2020,Paul Berton
+2021,George Sinclair
+2022,Jackson Pope
+2023,Benoit Michaud
+2024,Michele Mura
+2025,Valentijn Eekels
+2026,Sebastiaan van den Roovaart
+2027,Donald X. Vaccarino
+2028,Joseph Huber (II)
+2029,Darin A. Leviloff
+2030,Nick Richardson
+2031,Paolo Parente
+2032,Olivier Zamfirescu
+2033,Stephen A. Cuyler
+2034,Daniel Val
+2035,Wojciech Rzadek
+2036,Felbrigg Herriot
+2037,Colin Dimock
+2038,Christophe Leclercq
+2039,Alain Ollier
+2040,Steve Velte
+2041,Jef Gontier
+2042,Ed Teixeira
+2043,Stephen Schubert
+2044,Neil Fawcett
+2045,Mark Sims
+2046,Peter Struijf
+2047,Sean Ross (I)
+2048,Klaus Westerhoff
+2049,Gabriel Ecoutin
+2050,Marco Teubner
+2051,Justin Thompson
+2052,Michael Hetherington
+2053,Alain Padfield
+2054,Franco Sammarco
+2055,Derek Sinclair
+2056,Christopher Worth
+2057,Rick Maxey
+2058,Seiji Kanai
+2059,"Artur ""Garnek"" Ganszyniec"
+2060,Maciej Sabat
+2061,Aaron Lauster
+2062,Lloyd Ash Pyne
+2063,Nigel Pyne
+2064,Perepau Llistosella
+2065,Matt Mette
+2066,Marco Bing
+2067,Juan Carlos Pérez Pulido
+2068,Michael Nietzer
+2069,Oliver Wolf
+2070,David Short
+2071,Mark Mokszycki
+2072,Fabrice Besson
+2073,Eric B. Vogel
+2074,Carl Paradis
+2075,Philippe Nouhra
+2076,Dirk Liekens
+2077,Łukasz M. Pogoda
+2078,George Howard Monks
+2079,Servando Carballar
+2080,Jean-Marc Courtil
+2081,Matthew Campbell
+2082,Xavier Georges
+2083,Knut Grünitz
+2084,Brian Berg Asklev Hansen
+2085,Björn Jansson
+2086,Daniel Johansson
+2087,Markus Kropf
+2088,Christian Sovis
+2089,Yves le Quellec
+2090,Nicolas Rident
+2091,Udo Peise
+2092,Chris Taylor (I)
+2093,John Kisner
+2094,Hans Mielants
+2095,Philippe Proux
+2096,Kevin Kim
+2097,Ian Copple
+2098,Gil Hova
+2099,Ta-Te Wu
+2100,Jean-Louis Roubira
+2101,William Sininger
+2102,Richard Kane
+2103,Mike Ruttler
+2104,Kim Vandenbroucke
+2105,Derek Chinn
+2106,Daniel Callister
+2107,James Mathe
+2108,Alf Seegert
+2109,Chris Handy (I)
+2110,Katharine Chapman
+2111,Tim Mierzejewski
+2112,Benjamin Schwer
+2113,Joe Wetherell
+2114,Brad Defruiter
+2115,Jim Bailey
+2116,Wolfgang Sentker
+2117,Ralf zur Linde
+2118,Matthew A. Cohen
+2119,Yakov Kaufman
+2120,Yoav Ziv
+2121,Olivier Lamontagne
+2122,Zoltán Aczél
+2123,Zoltán Ágó
+2124,Jack Degnan
+2125,Nils Finkemeyer
+2126,Alain Rivollet
+2127,Cristyn Magnus
+2128,Don Eskridge
+2129,Max Winter Osterhaus
+2130,Cephas Howard
+2131,Jim Krohn
+2132,Richard Denning
+2133,Inon Kohn
+2134,Daniel Weaver
+2135,Momo Besedic
+2136,Tim Harrison
+2137,Allan Schaufuss Laursen
+2138,Mark Rees-Andersen
+2139,Cynthia Bodin
+2140,Bastiaan Brederode
+2141,Meelis Looveer
+2142,Dirk Baumann
+2143,Robert K. Gabhart
+2144,Vital Lacerda
+2145,Julien Faubet
+2146,Sylvain Hatesse
+2147,Tony Boydell
+2148,Devin Granger
+2149,Nathan Isaac
+2150,John Kleinschmidt
+2151,Diego Rich
+2152,Collin Smith
+2153,Simon Cogan
+2154,Ron Badkin
+2155,Caron Badkin
+2156,Bruce Allen
+2157,Göran Björkman
+2158,Stefan Ekström
+2159,Eric Hanuise
+2160,Steven Cunliffe
+2161,Emmanuel Aquin
+2162,Dmitry Kibkalo
+2163,Jonathon Loucks
+2164,Jonathan Leistiko
+2165,Francesco Sirocchi
+2166,Mike Drysdale
+2167,Dave LeLacheur
+2168,David Sirlin
+2169,Nick Hayes
+2170,Michael Faciane
+2171,Justin De Witt
+2172,Bill Madison
+2173,Drew Chamberlain
+2174,Frédéric Henry
+2175,Damien Desnous
+2176,Timofey Bokarev
+2177,Kyle Battle
+2178,Ken Griffin
+2179,Russ Rupe
+2180,Jeff Morrow
+2181,Sam Waller
+2182,Greg Zima
+2183,Charly Cazals
+2184,Carmelyn Calvert
+2185,Tory Niemann
+2186,Guilhem Debricon
+2187,James Hata
+2188,Josh Dillon
+2189,Daniel Dranove
+2190,Eli Halpern
+2191,Ben Hantoot
+2192,David Munk
+2193,David Pinsof
+2194,Max Temkin
+2195,Eliot Weinstein
+2196,Jay Cormier
+2197,Sen-Foong Lim
+2198,Dan Schnake
+2199,Pierluca Zizzi
+2200,Ivo Dekoning
+2201,Nathan Caroland
+2202,Eric Johns
+2203,Dan Weber
+2204,Michiel Justin Elliott Hendriks
+2205,Filip Miłuński
+2206,Travis Worthington
+2207,Marcin Podsiadło
+2208,Francesco Rotta
+2209,Eric Herman Endres
+2210,Brett Picotte
+2211,Colby Dauch
+2212,Jerry Hawthorne
+2213,John C. Douglass
+2214,Brett Myers
+2215,Tonton Z
+2216,Brian Knudson
+2217,Brent Knudson
+2218,George Chastain
+2219,Jason Coffey
+2220,Chuck Kroegel
+2221,Adam Poots
+2222,Bauldric & Friends
+2223,Christof Tisch
+2224,Byron Collins
+2225,Pål Keller Carlquist
+2226,Naoki Homma
+2227,Madoka Kitao
+2228,Mark Chaplin
+2229,Krzysztof Cywicki
+2230,Rafał Cywicki
+2231,Krzysztof Hanusz
+2232,Andy Oakey
+2233,Guglielmo Duccoli
+2234,Magnus Esko
+2235,Ryan Amos
+2236,Marc Kelsey
+2237,Aron West
+2238,Lorenzo Silva
+2239,Lorenzo Tucci Sorrentino
+2240,Brian Youse
+2241,Graeme Jahns
+2242,Christian Zoli
+2243,David Ausloos
+2244,Mike Mearls
+2245,Theodore Aitken
+2246,Jean-Christophe Bouvier
+2247,Matthew Grau
+2248,John Stallard
+2249,Kenichi Tanabe
+2250,Susanne Armbruster
+2251,John Werner
+2252,Lorenzo Tarabini
+2253,Matt Worden
+2254,Gavan Brown
+2255,Gary Graber
+2256,Randall N. Bills
+2257,John Haward
+2258,Dean Bass
+2259,Chris Colston
+2260,Matt Tolman
+2261,Craig Bartell
+2262,Tim Flowers
+2263,Denis Blanchot
+2264,Jacques Cottereau
+2265,Brandon Tibbetts
+2266,Kristian Amundsen Østby
+2267,Gilbert Collins
+2268,Dave Stiffler
+2269,John Clowdus
+2270,Jesper C. Nielsen
+2271,John Montague
+2272,Cristina Ramos
+2273,David Schiller
+2274,Daniel A. George (I)
+2275,Angèle Maublanc
+2276,Masayuki Kudou
+2277,Pietro Valentyne
+2278,François Valentyne
+2279,Sly Valentyne
+2280,Rant Valentyne
+2281,Brian Engelstein
+2282,Geoff Engelstein
+2283,Mary Jo Reutter
+2284,Emmanuel Fille
+2285,Martine Moisand
+2286,Klaus Kreowski
+2287,Charles Chevallier
+2288,Catherine Dumas
+2289,Pascal Pelemans
+2290,Tim Roediger
+2291,Mike Richie
+2292,Hans Kishel
+2293,Andrew Korson
+2294,Marco Ruskowski
+2295,Marcel Süßelbeck
+2296,Matthias Cramer
+2297,Mr. Bistro
+2298,Vangelis Bagiartakis
+2299,Olivier Pauwels
+2300,Kevin L. Jones
+2301,Kim Satô
+2302,Rob Bartel
+2303,Paul E. Nowak
+2304,Christopher Nowak
+2305,Gottardo Zancani
+2306,Max Kirps
+2307,Henry Haskell
+2308,Alex Sanders
+2309,Simon Berman
+2310,David Carl
+2311,Robert Hawkins
+2312,Ron Kruzie
+2313,Brian Putnam
+2314,Anthony Rubbo
+2315,Walter H. Hunt
+2316,Gregory M. Pozerski
+2317,Henk van der Does
+2318,Daniel Quodbach
+2319,Kenji Yoshinari
+2320,Robert A. Kouba
+2321,Néstor Romeral Andrés
+2322,Bob Driscoll
+2323,Cédric Lefebvre
+2324,Andrew Innes
+2325,Jey Legarie
+2326,Scott W. Leibbrandt
+2327,Gunter Eickert
+2328,Dean Halley
+2329,Chris James (I)
+2330,John Welch
+2331,James Eastham
+2332,Steve Ellis (II)
+2333,Alexander Pfister
+2334,Fabien Bleuze
+2335,Patrick Stevens
+2336,Alex Stevens
+2337,Ignazio Corrao
+2338,Sean Cooke
+2339,Javier Jésus Domínguez Cruz
+2340,Mitchell Land
+2341,Petre Tutunea
+2342,Carlos Moreno Serrano
+2343,René-Jacques Mayer
+2344,Patrick Scharnitzky
+2345,Tom Luyckx
+2346,Fran Diaz
+2347,Florian Fay
+2348,Dmitry Knorre
+2349,Yves Tourigny
+2350,Jani Moliis
+2351,Tero Moliis
+2352,Fred Binkitani
+2353,Tim Fowers
+2354,Nate Hayden
+2355,Fabrice Rabellino
+2356,Shadi Torbey
+2357,Alberto Corral
+2358,Tyler Sigman
+2359,Touko Tahkokallio
+2360,Gil d'Orey
+2361,Paul Laane
+2362,Kyle Daniel
+2363,Daniel Kroegel
+2364,Eric A. Martin
+2365,Michael McGinnis
+2366,Andy Hopwood
+2367,Atsuo Yoshizawa
+2368,"D. Brad Talton, Jr."
+2369,team SAIEN
+2370,Marcin Krupiński
+2371,Sébastien Dujardin
+2372,Mandy Henning
+2373,Melissa Limes
+2374,Hayato Kisaragi
+2375,Andy Hoare
+2376,Phil Kelly
+2377,Andrew Kenrick
+2378,Robin Cruddace
+2379,Ulrich Blum
+2380,Jacobo Cagigal
+2381,Andrzej Kurek
+2382,Shem Phillips
+2383,Timo Multamäki
+2384,Max Holliday
+2385,Jack Greene
+2386,Clay Gardner
+2387,Patrick Leder
+2388,Hisashi Hayashi
+2389,Melanie James
+2390,Dave Mansell
+2391,Ryo Kawakami
+2392,David Brain
+2393,François Combe
+2394,Gilles Lehmann
+2395,Justin Brunetto
+2396,Tony Cimino
+2397,Tylar Allinder
+2398,Bryan Kinsella
+2399,Anthony Daamen
+2400,Matteo Santus
+2401,Toni Serradesanferm
+2402,Christophe Raimbault
+2403,Alexander Dotor-Mohring
+2404,Brigitte Dotor-Mohring
+2405,Stefan Franck
+2406,David Grashoff
+2407,Daniel Nathmann
+2408,André Wiesler
+2409,Stefano Groppi
+2410,Julien Sentis
+2411,Mario Porpora
+2412,Pietro Righi Riva
+2413,Luca Francesco Rossi
+2414,Nicolò Tedeschi
+2415,Cody Miller
+2416,David Haslam
+2417,Sandeep Kharkar
+2418,Brian Weinstock
+2419,Philipp El Alaoui
+2420,Birgit Stolte
+2421,Christoph Bauer
+2422,Tomasz Ginter
+2423,Karol Madaj
+2424,Bob Lindner
+2425,Ayelet Pnueli
+2426,Philip Sabin
+2427,Brian Bennett
+2428,Robert Żak
+2429,Christoph Reiser
+2430,Sebastian Resl
+2431,Mat Brinkman
+2432,Jochen Hartmann
+2433,Steve Carey
+2434,Dave Schueler
+2435,Thomas Daum
+2436,Violetta Leitner
+2437,Britta Wolf
+2438,Terry Doherty
+2439,James Flack
+2440,Julian Glover
+2441,Roberta Taylor
+2442,Michael Sistrunk
+2443,Thomas Colthurst
+2444,Scott Porter
+2445,Bryce Porter
+2446,Dimitris Drakopoulos
+2447,Konstantinos Kokkinis
+2448,Miles Ratcliffe
+2449,Tim Bugher
+2450,Victor Moyer
+2451,CW Karstens
+2452,Jason Sondoh
+2453,Piotr Haraszczak
+2454,Christoph Puhl
+2455,Alessandro Lala
+2456,Nikolas Sakaloglou
+2457,Sotirios Tsantilas
+2458,Amy Weinstock
+2459,David Gregg
+2460,Arne Holmström
+2461,Bryan Fischer
+2462,John Sizemore
+2463,Mike Kollross
+2464,Brian Turtle
+2465,Dirk Knemeyer
+2466,Clint Herron
+2467,Sylvain Dépré
+2468,Matthew Nuccio
+2469,Kit Ho
+2470,Matthew Laird
+2471,Michael Laird
+2472,Joshua Laird
+2473,Jason Little
+2474,Luca Cammisa
+2475,Lauge Luchau
+2476,Riccardo Guerra
+2477,Giulio Guerra
+2478,Marco Mutta
+2479,Scott Frisco
+2480,Steven Strumpf
+2481,Sean MacDonald
+2482,Mark Calin Caliman
+2483,Carmen Kleinert
+2484,Massimo Pesce
+2485,Philippe Beaudoin
+2486,Pierre Poissant-Marquis
+2487,Mons Johnson
+2488,Galen Ciscell
+2489,Chris Birkenhagen
+2490,John Cadice
+2491,Deke Stella
+2492,Jerry Shiles
+2493,Steffen Bogen
+2494,Oliver Kiley
+2495,Leonard Boyd
+2496,David Brashaw
+2497,Marco Valtriani
+2498,Mr. Kageyama
+2499,Dave Heberer
+2500,Dustin DePenning
+2501,Simone Luciani
+2502,James Spurny
+2503,Riley Wilkinson
+2504,Beau Beckett
+2505,Jeph Stahl
+2506,Larry Bogucki
+2507,Jonathan Martel
+2508,Chris Orszak
+2509,Hal von Hofe
+2510,Alex Weldon
+2511,Nicolas Assenbrunner
+2512,Thomas Robert Van der Heiden
+2513,Matthias Prinz
+2514,Jean-Luc Renaud
+2515,Gary Arant
+2516,Ian Estrin
+2517,Jeff Liu
+2518,Ryan O'Connor
+2519,Sylvain Ménager
+2520,Kuraki Mura
+2521,Nuno Bizarro Sentieiro
+2522,Paulo Soledade
+2523,Dan Klitsner
+2524,M.H. Ribeiro
+2525,Edward Sindelar
+2526,Corinna Harder
+2527,Jens Schumacher
+2528,R. Eric Reuss
+2529,Loïc Lamy
+2530,Marco Pranzo
+2531,Isaias Vallejo
+2532,Michel Baudoin
+2533,Mike Donais
+2534,Paul Sottosanti
+2535,Aaron Belmer
+2536,Henri Kermarrec
+2537,Sam Brown
+2538,Alex Bykov
+2539,Ryan Laukat
+2540,Don Lloyd
+2541,Avrom Tobias
+2542,Tristan Hall
+2543,Alexander Boucharelis
+2544,Lefteris Iroglidis
+2545,Anestis Iroglidis
+2546,Alex Bagosy
+2547,Anne-Marie De Witt
+2548,Brian David-Marshall
+2549,Matthew Wang
+2550,Hermann Luttmann
+2551,Zvi Shalem
+2552,Gali Shimoni
+2553,Chris Withers
+2554,Maxence Dumontet
+2555,Patrice Gasser
+2556,Christophe Pont
+2557,Julie Saffre
+2558,Diego Ibáñez
+2559,Björn Rabenstein
+2560,Seth Roback
+2561,Pierluigi Frumusa
+2562,Greg Powers
+2563,Brian Powers
+2564,Scott Almes
+2565,Robert Leonhard
+2566,Brad Champeny
+2567,Oleksandr Nevskiy
+2568,Oleg Sidorenko
+2569,Kevin Lanzing
+2570,David Ekberg
+2571,Jaana Hintsanen
+2572,Tomi Rantala
+2573,Esa Wiik
+2574,Bryan Pope
+2575,Benjamin Pope
+2576,Alexandre Buchel
+2577,Jeff Billings
+2578,Mike Billings
+2579,Cherilyn Joy Lee Kirkman
+2580,Evan Denbaum
+2581,E. K. Lytle
+2582,Chris Ruggiero
+2583,Jun Sasaki
+2584,Joel Toppen
+2585,Aureliano Buonfino
+2586,Christopher Badell
+2587,Paul Bender
+2588,Adam Rebottaro
+2589,Grant Rodiek
+2590,"Emiliano ""Wentu"" Venturini"
+2591,Curtis Baer
+2592,Chris Gosselin
+2593,Chris Kreuter
+2594,Christoph Behre
+2595,T. C. Petty III
+2596,Marcos Macri
+2597,Mack Martin
+2598,Charlie Tyson
+2599,Yoshihisa Itsubaki
+2600,Alain Epron
+2601,Adam Sadler
+2602,Marc André
+2603,Richard Glazer
+2604,Tom Merrigan
+2605,Gabrio Tolentino
+2606,Sylvain Duchêne
+2607,Ludovic Roudy
+2608,Bruno Sautter
+2609,Britton Roney
+2610,Fernando Abad
+2611,Trevor Cram
+2612,Hubert Bartos
+2613,Łukasz S. Kowal
+2614,Firmino Martínez
+2615,Grant Fikes
+2616,Emely Brand
+2617,Lukas Brand
+2618,Greg Daigle
+2619,Jiri Mikolas
+2620,David Boniffacy
+2621,Óscar Arévalo
+2622,Dong-Hwa Kim
+2623,Hope S. Hwang
+2624,Kimmo Sorsamo
+2625,Ben Stoll
+2626,Andrei Novac
+2627,Antonio Scrittore
+2628,Cielo d'Oro
+2629,Marcin Tomczyk
+2630,Jacob Fryxelius
+2631,Daniel Fryxelius
+2632,Thomas Fryxelius
+2633,Julie Ahern
+2634,Jeff Gracia
+2635,Matt Saunders
+2636,Francesco Berardi
+2637,Andreas Kuhnekath
+2638,Carla Horger
+2639,Steve A. Wood
+2640,Tyler Panian
+2641,Andrea Mainini
+2642,Patrick Otley
+2643,Jonathan Franklin
+2644,Steven Lykowski
+2645,Mark Klassen
+2646,Doug Bass
+2647,Dave Choi
+2648,Rodney Thompson
+2649,Vladimír Brummer
+2650,Filip Neduk
+2651,Dan Cassar
+2652,Pascal Cadot
+2653,Jason Maxwell
+2654,Evan Derrick
+2655,Neil Crowley
+2656,Jason Kotarski
+2657,Jeff Grossman
+2658,Michael Coe
+2659,Jung-Hun Lim
+2660,Jeremy Anderson
+2661,Murat Célébi
+2662,Nicolas Degouy
+2663,TOT
+2664,Sergey Golubkin
+2665,Wombat Sanders
+2666,Nina Paley
+2667,Jeff Ochs
+2668,Jorge Valenzuela Palacios
+2669,Louis Malz
+2670,Stefan Malz
+2671,Gregory M. Smith
+2672,Raphaël Guiton
+2673,Jean-Baptiste Lullien
+2674,Leandro Pires
+2675,Jaron Frost
+2676,Michael Eskue
+2677,Colleen Macklin
+2678,John Sharp
+2679,Eric Zimmerman
+2680,Michael Donais
+2681,Robert Burke
+2682,Edward Bolme
+2683,Jason Serrato
+2684,Nadezhda Penkrat
+2685,Yury Yamshchikov
+2686,Thomas Vande Ginste
+2687,Wolf Plancke
+2688,Andreas Steiger
+2689,Darrell Louder
+2690,Levi Mote
+2691,Sarah Sharp
+2692,Johnny Ebsen
+2693,Christopher Guild
+2694,Frank Bebenroth
+2695,Brett J. Gilbert
+2696,Walter Schranz
+2697,Ole Steiness
+2698,Danila Goryunov
+2699,Thiago Boaventura
+2700,Thomas Kjølby Laursen
+2701,Kåre Storgaard
+2702,Steen Thomsen
+2703,Josep M. Allué
+2704,Kristin Mückel
+2705,Brian Mayer
+2706,Gene Mackles
+2707,Ben Harkins
+2708,Paolo Bertollo
+2709,Nicola Iannone
+2710,Paolo Mazza
+2711,Simone Silini
+2712,Amabel Holland
+2713,Fred MacKenzie
+2714,"Jonathan ""Skippy"" Schwarz"
+2715,David Blanchard
+2716,Brian Frodema
+2717,John Jacobsen
+2718,Stephen Avery
+2719,Tom Vasel
+2720,J. R. Blackwell
+2721,Major Johnson
+2722,Bri Lance
+2723,Jennifer Rodgers
+2724,Daniel Solis
+2725,Jesse Whitworth
+2726,Andrew Wilson (I)
+2727,Brent Beck
+2728,Jeffrey Beck
+2729,Ben Pinchback
+2730,Matt Riddle
+2731,Andrea Crespi
+2732,Babis Giannios
+2733,Sheamus Parkes
+2734,Gina Manola
+2735,Joanna Kijanka
+2736,Gioacchino Prestigiacomo
+2737,Brent Povis
+2738,Marco Canetta
+2739,Stefania Niccolini
+2740,Kevin Tatroe
+2741,Jocularis
+2742,Ian Stedman
+2743,Matthew Papa
+2744,Agnieszka Kopera
+2745,jim pinto
+2746,Konstantin Krivenko
+2747,Sydney Engelstein
+2748,Carlo Lavezzi
+2749,Steffen Brückner
+2750,Chris Gabrielson
+2751,Dieter Nüßle
+2752,Daniele Tascini
+2753,Michael R. Keller
+2754,Corentin Lebrat
+2755,David Luis Sanhueza
+2756,Alban Viard
+2757,Zach Gage
+2758,Lukas Litzsinger
+2759,Dan Raspler
+2760,Al Rose
+2761,Adam Carlson
+2762,Josh J. Carlson
+2763,Davide Rizzi
+2764,Nicolas Bernard
+2765,Lionel Borg
+2766,Neil J. Opitz
+2767,Anastasios Grigoriadis
+2768,Panagiotis Tsirogiannis
+2769,Rob Baxter
+2770,Athena Cagle
+2771,Jasn Painter
+2772,Jason Tagmire
+2773,Will Schoonover
+2774,Ben Rosset
+2775,Elad Goldsteen
+2776,Teale Fristoe
+2777,Scott Muldoon
+2778,William Terdoslavich
+2779,Benoit Vogt
+2780,David J. Lewis
+2781,Rustan Håkansson
+2782,Nina Håkansson
+2783,Einar Rosén
+2784,Robert Rosén
+2785,Hal Eccles
+2786,Will Kenyon
+2787,Krzysztof Wolicki
+2788,Tom Decker
+2789,Andreas Zimmermann
+2790,Adam Troke
+2791,Yoann Levet
+2792,Ludovic Gaillard
+2793,Nick Sibicky
+2794,François Rouzé
+2795,Emerson Matsuuchi
+2796,Giorgio De Michele
+2797,Michael Menzel
+2798,Andreas Schmidt
+2799,Brian Train
+2800,Marcin Welnicki
+2801,Nicola Berger
+2802,Jörg von Rüden
+2803,Brett Brimmer
+2804,Zhu Rong
+2805,David Boostrom
+2806,James H. Waller
+2807,Andrew Bond
+2808,Arkadiusz Otremba
+2809,Alex Barbieri
+2810,Robert J. Hudecek
+2811,Stephen DeBaun
+2812,Frank Crittin
+2813,Grégoire Largey
+2814,Christophe Borgeat
+2815,Michael Iachini
+2816,Jason Walden
+2817,Jeremy Lennert
+2818,Eduardo Baraf
+2819,Justin Gibbs
+2820,Jamey Stegmaier
+2821,Alan Stone
+2822,Aaron Dill
+2823,John Kovaleski
+2824,Sean Sweigart
+2825,Pantelis Bouboulis
+2826,Leigh Caple
+2827,Matt Eklund
+2828,Jim Gutt
+2829,Yannick Gervais
+2830,Dwight Sullivan
+2831,Brian Kohrman
+2832,Jonathan Fryxelius
+2833,Benjamin Fryxelius
+2834,Chris Leder
+2835,Ken Grazier
+2836,Roger Miller
+2837,Emanuele Santandrea
+2838,Łukasz Woźniak
+2839,David Cornelius
+2840,Nathan Cornelius
+2841,Jeff Cornelius
+2842,Michael Gustavsson
+2843,Andrew Hackard
+2844,Tomasz Lewandowicz
+2845,Motohiro Nakamura
+2846,Johannes Schmidauer-König
+2847,Frans Rookmaaker
+2848,Jesse Catron
+2849,Jeff Glickman
+2850,Tomasz Bylina
+2851,Adam Kwapiński
+2852,Jakub Wasilewski
+2853,Emil Larsen
+2854,Gary Kim
+2855,Andrea Nani
+2856,Thomas Spitzer
+2857,Luke Laurie
+2858,Johannes Goslar
+2859,Oliver Sihiveer
+2860,Michał Stajszczak
+2861,Graydon Schlichter
+2862,Kalle Krenzer
+2863,Luca Bellini
+2864,Luca Borsa
+2865,Florian Racky
+2866,Jason Boomer
+2867,Petr Bělík
+2868,EULER'S GAME
+2869,Paco Yanez
+2870,Steffen Benndorf
+2871,Rikki Tahta
+2872,Jarmo Kuitunen
+2873,Martti Ojalainen
+2874,Daryl Andrews
+2875,Jérémy Peytevin
+2876,Johnny O'Neal
+2877,Chris O'Neal
+2878,Christopher O'Neal
+2879,ginkgo
+2880,François-Stanislas Thomas
+2881,Mark Sellmeyer
+2882,Isaac Vega
+2883,Per Gauding
+2884,Wei-Hwa Huang
+2885,Jean-Baptiste Fremaux
+2886,Thomas Luzurier
+2887,Paul-Adrien Tournier
+2888,Michel Grenier
+2889,Matthieu Regney
+2890,Javier Velásquez
+2891,Chad Brown
+2892,Tanis O'Connor
+2893,Gaby Weidling
+2894,Michał Sieńko
+2895,Michael R. Brandl
+2896,Brady Lang
+2897,Jason D. Pilla Cannoncro
+2898,Justin A. Pilla
+2899,Jordi Gené
+2900,Gregorio Morales
+2901,Daniel Danzer
+2902,A. J. Porfirio
+2903,Alan Gerding
+2904,Sean McCoy
+2905,Daniel Mersey
+2906,Ben Haskett
+2907,Jason Glover
+2908,Ewen Cluney
+2909,Gaëtan Beaujannot
+2910,Andrew Wright (II)
+2911,Kuro
+2912,Nick Street
+2913,Martin Vaux
+2914,Gregory Marques
+2915,Sean McCarthy
+2916,Jay Schneider
+2917,Michael Morris
+2918,Lydia Ortiz
+2919,Jérémie Caplanne
+2920,Frédéric Guérard
+2921,Bill Podurgiel
+2922,Ted Terranova
+2923,Reinhard Mensen
+2924,Immanuel Casto
+2925,Sam Coates
+2926,Dominique Breton
+2927,Florence Fraga
+2928,Martin Nedergaard Andersen
+2929,Stuart Sisk
+2930,Matt Buchanan
+2931,Rocco Privetera
+2932,Nathanael Mortensen
+2933,Daniel Berger (I)
+2934,Simon McGregor
+2935,Dirk Hillebrecht
+2936,Tanja Engel
+2937,Sara Engel
+2938,Robert Auerochs
+2939,Pierre-Yves Lebeau
+2940,Oliver Sibthorpe
+2941,Gary Sibthorpe
+2942,Jesús Torres Castro
+2943,Tom McLean
+2944,Brad O'Farrell
+2945,Sean Scott Garrity
+2946,Chris Zinsli
+2947,Suzanne Zinsli
+2948,Guan Chih Huang
+2949,David Villegas
+2950,Christopher Witt
+2951,Krista Witt
+2952,Mark Major
+2953,Joe Herbert
+2954,Dave Herbert
+2955,Kevin Chang
+2956,Diego M. Lobariñas Criserá
+2957,Adrián Ferreiro
+2958,Todd Sanders
+2959,David Fooden
+2960,David Malki
+2961,Kris Straub
+2962,Simone Romano
+2963,Nunzio Surace
+2964,Randy Hoyt
+2965,Samuel Strick
+2966,Chris Darden
+2967,Mark C. MacKinnon
+2968,Ed Bryan
+2969,Alexandre Garcia
+2970,Ronald Hoekstra
+2971,Patrick Zuidhof
+2972,Jack Dire
+2973,Stephen Sauer
+2974,Bruno Crépeault
+2975,Joseph Kisenwether
+2976,Noriaki Watanabe
+2977,Koji Malta
+2978,Hassan Lopez
+2979,Lincoln Petersen
+2980,"Tom W. Green, III"
+2981,Stephen C. Smith
+2982,Tycho van den Broek
+2983,Legend Dan Hoffman
+2984,Brian Shotton
+2985,Kenny Sims
+2986,Tom Bleys
+2987,Ian Van Gemeren
+2988,Bart Waeterschoot
+2989,Jukka Höysniemi
+2990,Cédrick Chaboussit
+2991,Frédérick Condette
+2992,Curt Crane
+2993,Kane Klenko
+2994,Ken Gruhl
+2995,Quentin Weir
+2996,Dan Rowen
+2997,Elisa Teague
+2998,Saar Shai
+2999,Guy Haley
+3000,Lance Hill
+3001,Frédéric Colombier
+3002,Vince D'Amelio
+3003,Joe Morrissey
+3004,Doug Woolsey
+3005,Dan Keltner
+3006,Anthony Conta
+3007,Henry Jasper
+3008,The M.N.G. Collective
+3009,Akihisa Okui
+3010,Liz Spain
+3011,Joey Vigour
+3012,Erik V Larsen
+3013,John Gibson
+3014,Jeremy White
+3015,Joe Babbitt
+3016,Will M. Baker
+3017,Tony Go
+3018,Corey Young
+3019,Mark Rivera
+3020,Jason Topolski
+3021,Gerhard Hecht
+3022,Alex Churchill
+3023,Tom Norfolk
+3024,Aaron Haag
+3025,Klaus Geis
+3026,Masao Suganuma
+3027,Yeon-Min Jung
+3028,Jun-Hyup Kim
+3029,Matthew Dunstan
+3030,David Harding (II)
+3031,Francisco Gallego Arredondo
+3032,Paul Lamond
+3033,Etienne Espreman
+3034,Juraj Bilich
+3035,Roberto Mancino
+3036,Trey Chambers
+3037,Guillaume Lémery
+3038,Nicolas Schlewitz
+3039,Takahiro Amioka
+3040,Jürgen Mayer
+3041,Olivier Chanry
+3042,Michel Pinon
+3043,Krzysztof Matusik
+3044,Jim Dietz
+3045,Erika Svanoe
+3046,Christina Ng Zhen Wei
+3047,Yeo Keng Leong
+3048,Joe Andrews
+3049,John Wrot!
+3050,Walter Schneider
+3051,Ian Richard
+3052,Ed Marriott
+3053,Jun'ichi Sato
+3054,Chris Marling
+3055,Rob Fitzpatrick
+3056,Nikki Valens
+3057,Shimpei Sato
+3058,Adam P. McIver
+3059,Brian Leet
+3060,Kevin Worden
+3061,Isaac Childres
+3062,Ivan Prat
+3063,Tomasz Kaźmierski
+3064,Tomasz Kaznocha
+3065,Luther Bell Hendricks V
+3066,Sascha Ackermann
+3067,Lars Beckmann
+3068,Peggy Chassenet
+3069,Manuel Rozoy
+3070,Timur Kadirov
+3071,Sergey Kuznetsov
+3072,Travis R. Chance
+3073,Steve Bennett
+3074,Judy Martin
+3075,Marcus Ross
+3076,Cara Ryan
+3077,Brian Poel
+3078,Sean Dallas McDonald
+3079,Michael Keller (II)
+3080,"Andreas ""ode."" Odendahl"
+3081,Rolf Sagel
+3082,André Spil
+3083,Richard Clarke
+3084,Fabrice Vandenbogaerde
+3085,Annick Lobet
+3086,Nikolay Pegasov
+3087,Bono Light
+3088,Norman Sommer
+3089,Lisandro Nembrini
+3090,Gonzalo Rodrigo
+3091,Scott Diehl
+3092,David Lankton
+3093,Sarah Reed
+3094,Will Reed
+3095,David J. Mortimer
+3096,Dan Shapiro
+3097,Steven Poelzing
+3098,Jason Corace
+3099,Matt Anderson
+3100,Redd Cohen
+3101,Aaron Darland
+3102,David Hanold
+3103,Alex Putfin
+3104,Paul MacKinnon
+3105,Jeremy Hogan
+3106,Werner Ernst George Muller
+3107,Robert Dijkman Dulkes
+3108,Matt Golec
+3109,JR Honeycutt
+3110,Wojtek Krupnik
+3111,Wojtek Wojcik
+3112,Thomas Klausner
+3113,Matthew Ma
+3114,BakaFire
+3115,Manu Palau
+3116,Fabien Chevillon
+3117,Uta Krueger
+3118,Bernd Poloczek
+3119,Jaro Andruszkiewicz
+3120,Waldek Gumienny
+3121,Aleksei Kalinin
+3122,Petr Tyulenev
+3123,Jake Staines
+3124,Nicholas Bodart
+3125,Pierre-Emmanuel Legrain
+3126,Carlo Emanuele Lanzavecchia
+3127,Johannes Zirm
+3128,Desnet Amane
+3129,Tom Stasiak
+3130,Christopher Niewiadomski
+3131,Jay Meyer
+3132,Amanda Craig
+3133,Mike Langlois
+3134,David Hladky
+3135,Keith Matejka
+3136,Jarek Ewertowski
+3137,Grzegorz Oleksy
+3138,József Dorsonczky
+3139,Rick Martin
+3140,Frank Alberts
+3141,Russell Ng
+3142,Pawn
+3143,Fernando Chavarria
+3144,Judit Hurtado
+3145,Wesley Lamont
+3146,Hisanori Hiraoka
+3147,Masato Uesugi
+3148,Jonathan Gilmour
+3149,Christopher Batarlis
+3150,Jim Samartino
+3151,Aza Chen
+3152,Ruben Dijkstra
+3153,Ruurd Lammers
+3154,Sayaka Amioka
+3155,Michael Mindes
+3156,Dennis Hoyle
+3157,Jason Hawronsky
+3158,Matt Whitaker
+3159,Daniel Jenkins
+3160,Christopher Urinko
+3161,Tom Cleaver
+3162,Tsai Huei-Chiang
+3163,Jason D. Kingsley
+3164,Charles C. Wright
+3165,Jesse Labbe
+3166,Enric Aguilar Almodóvar
+3167,Johannes Sich
+3168,David Chott
+3169,Luca Bernardini
+3170,Andrea Colletti
+3171,Daniele Colletti
+3172,Mateusz Albricht
+3173,Théo Rivière
+3174,Brian Henk
+3175,Clayton Skancke
+3176,Nick Little (I)
+3177,Loren Cunningham
+3178,Jamie Cunningham
+3179,Arve D. Fühler
+3180,Jeroen Geenen
+3181,Kurt Keckley
+3182,Danny Devine
+3183,Juma Al-JouJou
+3184,Micah Fuller
+3185,Peter Gousis
+3186,Michael D. Kelley
+3187,David Chircop
+3188,Yannick Massa
+3189,J. Alex Kevern
+3190,Martin Kallenborn
+3191,Anders Tyrland
+3192,Olle Tyrland
+3193,Nicolas Poncin
+3194,Charlie Bink
+3195,Stephan Herminghaus
+3196,Jim Felli
+3197,Jon Perry
+3198,Derek Yu
+3199,Frédéric Morard
+3200,Steven Aramini
+3201,Binh Vo
+3202,Francesco Giovo
+3203,Gregory Carslaw
+3204,Matthew O'Malley
+3205,Rhuadrhi Oliver
+3206,Mauro Pane
+3207,Toby Farrands
+3208,Thiago Aranha
+3209,Guilherme Goulart
+3210,Fred Perret
+3211,Blaise Sewell
+3212,Samuel Mitschke
+3213,Jurgen Spreutels
+3214,Lucas Hedgren
+3215,Cole Wehrle
+3216,Aerjen Tamminga
+3217,Mat Hart
+3218,Richard Loxam
+3219,Manny O'Donnell
+3220,Wes Erni
+3221,Ben Madison
+3222,Konrad Perzyna
+3223,Tobey Ho
+3224,Douglas Schulz
+3225,Herschel Hoffmeyer
+3226,Ralph H. Anderson
+3227,Erin McDonald
+3228,Christian Strain
+3229,Alexandre Droit
+3230,Robert Cutter
+3231,Dave Schroeder (II)
+3232,Tim Eisner
+3233,Ryan Swisher
+3234,Philipp Klarmann
+3235,Alex Hague
+3236,Justin Vickers
+3237,Roberto Grasso
+3238,Brad Andres
+3239,Bruce Shadorf
+3240,Fabrice Beghin
+3241,Frédéric Delporte
+3242,Ian Brody
+3243,Filip Głowacz
+3244,Ireneusz Huszcza
+3245,Nathaniel Levan
+3246,Yuri Zhuravljov
+3247,Perry R. Silverman
+3248,Kinjiro
+3249,Frank Warneke
+3250,Robert Witter
+3251,Allen Chang
+3252,Alistair Kearney
+3253,Andrew Harman
+3254,John Kovalic
+3255,Lee Ju-Hwa
+3256,Antonio Ferrara
+3257,Sebastiano Fiorillo
+3258,Arron Watts
+3259,"Steven ""Razlo"" Bailey"
+3260,Kota Nakayama (中山 宏太)
+3261,Christos Giannakoulas
+3262,Manolis Zachariadis
+3263,Aldébaran Geneste
+3264,Tzvika Harpaz
+3265,Kevin Bishop
+3266,Leif Steiestol
+3267,Jim Harmon
+3268,Thomas M. Gofton
+3269,Aron Murch
+3270,Cameron Parkinson
+3271,Pesu Nabeno
+3272,Haralampos Tsakiris
+3273,Malte Kühle
+3274,Jerry Holkins
+3275,Mike Krahulik
+3276,Randy Rathert
+3277,Keren Philosophales
+3278,Michael Shinall
+3279,折口 日向 (Hinata Origuchi)
+3280,Katherine Cook (I)
+3281,Dan Finkel
+3282,Jeep Barnett
+3283,Miguel Bruque
+3284,Jon Sudbury
+3285,Nightsorrow Chou
+3286,Eros Lin
+3287,Zeldaaa Ling
+3288,Mark Corsey
+3289,Joe Price
+3290,JT Smith
+3291,Nick Blain
+3292,Will Donovan
+3293,Peter C. Hayward
+3294,Taiki Shinzawa (新澤 大樹)
+3295,Christopher Hamm
+3296,Cliff Kamarga
+3297,Shun Taguchi
+3298,Behrooz Shahriari
+3299,Greg Bush
+3300,Nobutake Dogen
+3301,Nao Shimamura
+3302,Lee Forester
+3303,Paolo Cecchetto
+3304,Christopher Chung
+3305,Manuel D. Cruz Díaz
+3306,Antonio J. Dionisio
+3307,Elwin Charpentier
+3308,Didier Dincher
+3309,Ludovic Barbe
+3310,Brian Suhre
+3311,Katalin Nimmerfroh
+3312,Dávid Turczi
+3313,Mihály Vincze
+3314,Brett Sobol
+3315,Seth Van Orden
+3316,Chuck D. Yager
+3317,Stéphane Maurel
+3318,Santiago Eximeno
+3319,Avery Alder
+3320,Dave Mazurek
+3321,Tim Swindle
+3322,Matúš Kotry
+3323,Orin Bishop
+3324,Katsumasa Tomioka
+3325,Eilif Svensson
+3326,Luke Crane
+3327,Daniel Alves
+3328,Patrick Matheus
+3329,Eurico Cunha Neto
+3330,Pauli Jantunen
+3331,Mikko Punakallio
+3332,Saku Tuominen
+3333,Max Wikström
+3334,C. Simon Reid
+3335,Richard Amann
+3336,Viktor Peter
+3337,Grzegorz Kalarus
+3338,Sebastian Oliwa
+3339,Seweryn Piotrowski
+3340,Jeff Dehut
+3341,Andrew Ruhnke
+3342,Scott Morris
+3343,Walter Vejdovsky
+3344,Tony Gullotti
+3345,Joshua Sprung
+3346,Ryan Mayes
+3347,Jacob A Bunting
+3348,Thibaud de la Touanne
+3349,Jonathan Hager
+3350,James Kniffen
+3351,Mark K. Swanson
+3352,Olivier Rolko
+3353,Przemysław Świerczyński
+3354,Scott Rogers (II)
+3355,Jonathan Ying
+3356,Giung Kim
+3357,Luigi Ferrini
+3358,Piotr Siłka
+3359,Péter Szöllősi
+3360,Adam Rehberg
+3361,Kim Brebach
+3362,Víctor Fernández
+3363,Gorka Mata
+3364,Sergi Solé Pascual
+3365,Brad Johnson (I)
+3366,Luis Álvaro Hernández
+3367,Alvar Sanz
+3368,Kate Beckett
+3369,David Rene Miller
+3370,Frank Thyben
+3371,Marc Brunnenkant
+3372,Gavin Birnbaum
+3373,Jonas Resting-Jeppesen
+3374,Mikkel Bertelsen
+3375,Jochen Scherer
+3376,Harold Buchanan
+3377,Norman Woods
+3378,Stefan Kloß
+3379,Roger Nord
+3380,Pascal Toupy
+3381,Daniel Rocchi
+3382,Matt Loomis
+3383,Mike Mullins
+3384,John Coveyou
+3385,Lipschitzz
+3386,Timofey Shargorodskiy
+3387,Alexandr Ushan
+3388,Andrew Christopher Enriquez
+3389,Johannes Berger
+3390,Julien Gupta
+3391,Jonathan Rivera
+3392,Bryce Walter
+3393,Marko Jelen
+3394,David Illescas
+3395,William Baldwin
+3396,Joseph Roush
+3397,Naomi Clark
+3398,Jan Zalewski
+3399,Tomer Braff
+3400,Edward Stevenson
+3401,Don Reid
+3402,Yuichi Sakashita
+3403,James D'Aloisio
+3404,Ethan Fleischer
+3405,Lucas Stewart
+3406,Nicholas Stewart
+3407,Ryan Smith
+3408,William Hall
+3409,Richelle Brady
+3410,Dave Fulton
+3411,Jacob Tlapek
+3412,Steve Resk
+3413,Błażej Kubacki
+3414,Yohan Lemonnier
+3415,Marc Ripoll
+3416,Lucas Gerlach
+3417,Y. Ohashi
+3418,Luke English
+3419,Myles O'Neill
+3420,Chih-Fan Chen
+3421,Robin Lees
+3422,Steve Mackenzie
+3423,Jouni Jussila
+3424,Tomi Vainikka
+3425,Enrique Dueñas González
+3426,Christopher Brown
+3427,Jean Yves Monpertuis
+3428,Sean Cahill
+3429,Jon Lonngren
+3430,Koota Yamada
+3431,Brad Brooks
+3432,Tobias Gohrbandt
+3433,Heiko Günther
+3434,Antonio Sousa Lara
+3435,Jason Mayer
+3436,Joe Ploch
+3437,Jamie Toon
+3438,Clayton Helme
+3439,Brooklynn Lundberg
+3440,Brenna Moncur
+3441,Ian Tate
+3442,Treo Game Designers
+3443,Bevan Clatworthy
+3444,KTR
+3445,Anthony Amato
+3446,Nicole Kline
+3447,"Radomir ""Gadina"" Mirchev"
+3448,Fidel Montesino
+3449,Cyrille Leroy
+3450,Goro Sasaki
+3451,Jonathon Ruland
+3452,Joël Gagnon
+3453,Marie-Ève Lupien
+3454,Simon Junker
+3455,Wolfgang Heidenheim
+3456,Andreas Molter
+3457,Marie Fort
+3458,Wilfried Fort
+3459,Constantine Kevorque
+3460,Matt Wolfe
+3461,Panagiotis Zinoviadis
+3462,Piotr Pieńkowski
+3463,Randy Scheunemann
+3464,Candy Weber
+3465,David Somerville
+3466,Alexander Lauck
+3467,Dan Letzring
+3468,Yan Yegorov
+3469,佐藤 雄介 (Yusuke Sato)
+3470,Richard Wilkins
+3471,Brian Fouts
+3472,Danny Johnson
+3473,Loren Coleman
+3474,Isaac Epp
+3475,Javier Garcia
+3476,Karim Aouidad
+3477,Johann Roussel
+3478,Seamus Finn
+3479,Stéphane Boudin
+3480,Maxime Rambourg
+3481,Jon Gill
+3482,Brian Kopleck
+3483,Joshua Buergel
+3484,Konstantinos Iovis
+3485,Ioannis Stamatis
+3486,Heike Kiefer
+3487,Hayo Siemsen
+3488,Patrick Lysaght
+3489,Fabien Riffaud
+3490,Simon Havard
+3491,Andrew Rowse
+3492,Gordon Calleja
+3493,Filippo Chirico
+3494,Tom Rohlf
+3495,Andy Van Zandt
+3496,Stefano Castelli
+3497,Ben Petrisor
+3498,Matthew Inman
+3499,Elan Lee
+3500,Heather O'Neill
+3501,Christopher O'Neill
+3502,Heather Wilson
+3503,Frédéric Vuagnat
+3504,Nicolas Sato
+3505,Hubert Spala
+3506,Aaron Brosman
+3507,Matthew Burch
+3508,Jake Given
+3509,Zach Given
+3510,Manfred Reindl
+3511,Volker Schächtele
+3512,Eddy Boxerman
+3513,Dave Burke
+3514,Olivier Grégoire
+3515,Thibaut Quintens
+3516,Morten Andersen
+3517,Tina Christensen
+3518,Robert Bonde Jensen
+3519,Lone Gram Larsen
+3520,Troels Vastrup
+3521,榎　智洋 (Tomohiro Enoki)
+3522,Paul Jefferies
+3523,Koen Hendrix
+3524,Shanon Lyon
+3525,Colt Tipton-Johnson
+3526,Darren Kisgen
+3527,Artyom Nichipurov
+3528,Yoshiteru Shinohara
+3529,Stephen Gibson
+3530,Joseph Fatula
+3531,Asger Harding Granerud
+3532,Daniel Skjold Pedersen
+3533,Mary Flanagan
+3534,Zara Downs
+3535,Max Seidman
+3536,Adam Sblendorio
+3537,Mataio Wilson
+3538,Alex Siedband
+3539,Matthew Moore
+3540,Souya Naito
+3541,Takashi Sakaue
+3542,Proyecto Enigma
+3543,Stefan Alexander
+3544,Artem Safarov
+3545,Jonathan Logan Clark
+3546,Benjamin Gerber
+3547,Thorsten Reichwein
+3548,Brent Critchfield
+3549,Sebastian Kozak
+3550,Michal Kozak
+3551,Michal Marciniak
+3552,Maciej Owsianny
+3553,Jason St.Just
+3554,Andy Geremia
+3555,Alexander Huemer
+3556,John Olson
+3557,Bryn Smith
+3558,Benoit Bannier
+3559,Pau Carles
+3560,Robert Couch
+3561,Andrew Federspiel
+3562,Chénier La Salle
+3563,Jeff Arbough
+3564,Michael Knight
+3565,Dave Ploense
+3566,Walter Barber
+3567,Ian VanNest
+3568,Andrew Zimmermann
+3569,Ryan Spangler
+3570,Sean Spangler
+3571,Kouji Kimura
+3572,Peter Schultz
+3573,David Gerrard
+3574,Roy Nambu
+3575,Samuel Bailey
+3576,Mason Crawford
+3577,Nate Heiss
+3578,Keith Richmond
+3579,Aviva Schecterson
+3580,Jacob Jaskov
+3581,Hannu Uusitalo
+3582,Julian Allain
+3583,Dani Demarest
+3584,Travis Hancock
+3585,Luca Vince Caltabiano
+3586,Catarina Lacerda
+3587,Markus Geiger
+3588,Daniel Windfeld Schmidt
+3589,César Gómez Bernardino
+3590,Kirk Uhlmann
+3591,Sami Laakso
+3592,Kristian Čurla
+3593,Freddie Carlini
+3594,Matt Corrado
+3595,Merrijoy Vicente
+3596,Jesse Li
+3597,François Gandon
+3598,Aleksander Biela
+3599,Kenneth Minde
+3600,Adam E. Daulton
+3601,John Hawkins
+3602,Michelle Menard
+3603,Chen Po-Chiao
+3604,Eason Kao
+3605,Taran Lewis Kratz
+3606,Joseph McCullough
+3607,Pete Ruth
+3608,Mark Thomas (I)
+3609,Brian Gomez
+3610,Jeff Warrender
+3611,Jan Vaněček
+3612,André Schillo
+3613,Andrew Benford
+3614,Marc Klerner
+3615,Annis Araim
+3616,Saad Choudri
+3617,Zubbar Choudri
+3618,Dr. Michael Pambos
+3619,Dilwar Rahim
+3620,Jaime González García
+3621,Jason Hibbert
+3622,Erik Burigo
+3623,Christian Olsen
+3624,David Zuckman
+3625,Milan Tasevski
+3626,Eduardo Crespo
+3627,Asger Johansen
+3628,Damien Monnier
+3629,Clayton Grey
+3630,Andrew Sallwasser
+3631,Mauro Chiabotto
+3632,Alessandro Chiabotto
+3633,Steve Venezia
+3634,Josh Lamont
+3635,Dan Cunningham
+3636,Tobias Hall
+3637,Gipi
+3638,Helaina Cappel
+3639,Leeson George
+3640,Alexandar Guerov
+3641,Ledha Guerova
+3642,Dave Killingsworth
+3643,David Ferguson (II)
+3644,Joel Finch
+3645,Roberto Pestrin
+3646,Anthony Burch
+3647,Shane Willis
+3648,Marco Pozzi
+3649,Vincent Burger
+3650,Bertrand Arpino
+3651,Manlio Zaninotti
+3652,Ryan Cowler
+3653,Domingo Cabrero
+3654,Carlos López
+3655,Santi Santisteban
+3656,Rick Holzgrafe
+3657,Remo Conzadori
+3658,Nestore Mangone
+3659,Christoph Toussaint
+3660,Unai Rubio
+3661,Alberto Barbieri
+3662,Luigi Cornaglia
+3663,Tim Kings-Lynne
+3664,Julia Schiller
+3665,Hervé Rigal
+3666,Benjamin Teuber
+3667,Nicolas Robert
+3668,Alexey Konnov
+3669,Alexey Paltsev
+3670,Anatoliy Shklyarov
+3671,Trehgrannik
+3672,Brad Culbertson
+3673,Mark Sierens
+3674,Vincent Bonnard
+3675,Aaron Kluck
+3676,Jon Mietling
+3677,Iori Tsukinami (月並いおり)
+3678,Roméo Hennion
+3679,Clément Leclercq
+3680,Andrew Scott
+3681,Jose D. Flores
+3682,Keith Rentz
+3683,Evgeny Nikitin
+3684,Yu-Chen Tseng
+3685,Maxime Tardif
+3686,Frank Brooks
+3687,Patrick Gere
+3688,Nico Pirard
+3689,Marcin Senior Ropka
+3690,Viola Kijowska
+3691,Fukutarou
+3692,Mike Gnade
+3693,Karl Marcelle
+3694,Robb De Nicola
+3695,Brady Sadler
+3696,Anna Oppolzer
+3697,Adrian Abela
+3698,Peter Scholtz
+3699,Johannes Krenner
+3700,Daniel Budacz
+3701,Piotr Krzystek
+3702,Łukasz Wrona
+3703,Manuel Correia
+3704,Gabriel J. Cohn
+3705,Gabriele Bubola
+3706,Heikki Harju
+3707,Rémi Gruber
+3708,Mark Gerrits
+3709,Miguel Marqués
+3710,Adrienne Ezell
+3711,Charlie Price
+3712,Rodrigo González
+3713,Alex Davy
+3714,Edward Chan
+3715,Dark Chan
+3716,Zero Cheung
+3717,Eugeni Castaño
+3718,Dries
+3719,Austin Rucker
+3720,Isra C.
+3721,Shei S.
+3722,Brent Vincent
+3723,Frank Sronce
+3724,Erik Dahlman (I)
+3725,Tyler Parrott
+3726,Adrian Bolla
+3727,Bujar Haskaj
+3728,Fabian Engeler
+3729,Pascal Frick
+3730,Pierre Lippuner
+3731,Stefan Weisskopf
+3732,Zachary Eagle
+3733,Flo de Haan
+3734,John Rodriguez
+3735,Attila Szőgyi
+3736,Tim Hutchings
+3737,Mathew Sisson
+3738,Matthew Grosso
+3739,Andy Patton
+3740,Matt Edmondson
+3741,Krzysztof Zięba
+3742,Nick Bentley
+3743,Glenn Ford
+3744,Mike Hutchinson
+3745,Dave Townsend
+3746,Tyler Tinsley
+3747,Hank Green
+3748,Evan Song
+3749,Pini Shekhter
+3750,Etienne Daniault
+3751,Anna Owarzany
+3752,Felix Mertikat
+3753,George Buckenham
+3754,Alex Fleetwood
+3755,Matthew Parkes
+3756,Scott Nelson
+3757,Anna-Marie Nelson
+3758,ゆお (Yuo)
+3759,James Hudson
+3760,Fabian Zimmermann
+3761,Tom Clare
+3762,Andrew Haught
+3763,Kris McCardel Ware
+3764,Julien Vergonjeanne
+3765,Eric Bleney
+3766,James M. Hewitt
+3767,Adam Smith (I)
+3768,Luís Brüeh
+3769,Jean-Claude Pellin
+3770,Ikaga-Ya
+3771,Dean Brown
+3772,Jeff Lai
+3773,John du Bois
+3774,Isaac Shalev
+3775,Štěpán Štefaník
+3776,Andrea Gallazzi
+3777,Elisa Lenardi
+3778,Pietro Navarotto
+3779,Brady Peterson
+3780,Juliana Moreno Patel
+3781,Ariel Rubin
+3782,Mike Boxleiter
+3783,Tommy Maranges
+3784,Ron Gonzalo García
+3785,Jakub Wiśniewski
+3786,Chris Lombardi
+3787,Coryn Lombardi
+3788,Bo-Anthony Boersen
+3789,Agnès Largeaud
+3790,Vojkan Krstevski
+3791,Ivana Krstevski
+3792,Maja Matovska
+3793,Toni Toshevski
+3794,Alberto Abudinen
+3795,Diego Benavente
+3796,Ketty Galleguillos
+3797,András Drozdy
+3798,Gombos Gergely
+3799,Gergely Kruppa
+3800,Mike Wokasch
+3801,宮野 華也 (Kaya Miyano)
+3802,Danny Zondervan
+3803,Andrew Veen
+3804,T.L. Simons
+3805,Michael Lipton
+3806,Matthieu Lanvin
+3807,Grégory Oliver
+3808,Kirsten Hiese
+3809,Marc-Uwe Kling
+3810,Marek Loskot
+3811,Jan Soukal
+3812,Kevin Riley
+3813,Aleksandr Starovojtov
+3814,Jason Beckerleg
+3815,Louis Simpson
+3816,Mark Latham
+3817,Carl White
+3818,Mark Aasted
+3819,藤田 真吾 (Shingo Fujita)
+3820,Shotaro Nakashima
+3821,大木基至 (Motoyuki Ohki)
+3822,Hiromi Oikawa
+3823,Alena Lebedeva
+3824,Pieter Boots
+3825,Philip Loyer
+3826,Max Valembois
+3827,Mattox Shuler
+3828,Urtis Šulinskas
+3829,Pierre Buty
+3830,Tom Butler
+3831,Michał Walczak
+3832,Víktor Bautista i Roca
+3833,Jennah Grimsey
+3834,Dylan Shearer
+3835,Aaron Sparke
+3836,Benjamin Morgan
+3837,Jordan Roberts
+3838,William Sheng
+3839,Konstantin Seleznev
+3840,Kirk Dennison
+3841,Grzegorz Okliński
+3842,Tim Puls
+3843,Toryo Hojo
+3844,N2
+3845,Bas Damoiseaux
+3846,Bart Latten
+3847,Alina Manzhelevska
+3848,Thomas Sing
+3849,Marshall Britt
+3850,Lukas Litvaj
+3851,Jeremie Kletzkine
+3852,Cédric Millet
+3853,Stephanie Kwok
+3854,Gordon Oscar
+3855,Liam Smith
+3856,Ekaterina Gorn
+3857,Igor Sklyuev
+3858,Aron Groot
+3859,Niek Jansma
+3860,Alex Tune
+3861,Joe Vargas
+3862,Peter Blenkharn
+3863,Germán P. Millán
+3864,Sebastián Koziner
+3865,Rocío Ogñenovich
+3866,Rebecca Bleau
+3867,Nicholas Cravotta
+3868,Morgane Gouyon-Rety
+3869,Simon Cutforth
+3870,John D. Clair
+3871,Christian Giove
+3872,Scott Martin (III)
+3873,Todd Medema
+3874,Jochen Eisenhuth
+3875,P. O. Barome
+3876,Takashi Hamada
+3877,Kenji Shimojima
+3878,Ghislain Masson
+3879,Klemens Kalicki
+3880,Brent Spivey
+3881,Peter Sanderson
+3882,James Vaughan
+3883,Frédéric Romero
+3884,"Jay E. Treat, III"
+3885,Chris Townley
+3886,Vincent Pritchard
+3887,Matthias Schmitt
+3888,Charles-Amir Perret
+3889,Ian Scrivins
+3890,David Thompson (I)
+3891,Arne Lorenz
+3892,Andy Breckman
+3893,Jordan Draper
+3894,Saashi
+3895,Lewis Shaw
+3896,Alex Berry
+3897,Gordon Alford
+3898,Jonathan Peletis
+3899,Patrick Rothfuss
+3900,Trevor Benjamin
+3901,Kedric Winks
+3902,Eric Alvarado
+3903,Alex Hall
+3904,Joshua Carlson
+3905,Cory Scanlan
+3906,Pete Shirey
+3907,Julien Prothière
+3908,Jacek Gołębiowski
+3909,Simone Cerruti Sola
+3910,Fel Barros
+3911,Romulo Marques
+3912,Mike Warth
+3913,Chris Darsaklis
+3914,Evangelos Foskolos
+3915,Stelios Kourtis
+3916,Karen Knoblaugh
+3917,Jordan Goddard
+3918,Mandy Goddard
+3919,Christopher Kirkman
+3920,Romaric Galonnier
+3921,David Newton
+3922,Hugh Ducker
+3923,Kevin Young
+3924,Chris Castagnetto
+3925,Kevin Ballestrini
+3926,Stephen Slota
+3927,Alisha Volkman
+3928,Kami Mandell
+3929,David Flies
+3930,Paolo Di Stefano
+3931,Gabriel Gendron
+3932,Mike Heim
+3933,Fabio Lopiano
+3934,Adrian Adamescu
+3935,Markus D. Still
+3936,Marco Portugal
+3937,James A. Wilson
+3938,Warny Marçano
+3939,Justin Blaske
+3940,Dann May
+3941,Stéphane Vachon
+3942,Evan Halbert
+3943,Ryan Mauk
+3944,Julian Anstey
+3945,Brian Reilly
+3946,Klaus Burmester
+3947,Joshua J Mills
+3948,Marie Cardouat
+3949,Rudy Seuntjens
+3950,Tim Blank
+3951,Sean Epperson
+3952,"Brander ""Badger"" Roullett"
+3953,Dennis Kirps
+3954,Conor McGoey
+3955,Zach Weisman
+3956,Nick Seluk
+3957,Floyd Lu
+3958,Jason Miceli
+3959,Paul Dennen
+3960,Alex Cutler
+3961,Matthew Tarulli
+3962,Chauncey
+3963,Roger Ho
+3964,Paul Salomon
+3965,TauCeti Deichmann
+3966,Brian Calhoun
+3967,Mike Denson
+3968,Tim Page
+3969,Igor Knop
+3970,Martino Chiacchiera
+3971,Josh Derksen
+3972,Dan Hoang
+3973,Eric Bittermann
+3974,Tiago Damey
+3975,Rüdiger Kopf
+3976,Matthieu Berthier
+3977,Sławomir Stępień
+3978,Hiroki Kasawa
+3979,Michael Aldridge
+3980,"M. Shawn Smith, II"
+3981,Alexander Bernhardt
+3982,Toldi Gábor
+3983,Boris Polonsky
+3984,Jérôme Ropert
+3985,Zach Abbott
+3986,Arwen Boyer
+3987,Josh Estill
+3988,Tim Pinder
+3989,Jeppe Norsker
+3990,Jérémy Pinget
+3991,Eric Dubus
+3992,Olivier Melison
+3993,Dave Kimmel
+3994,Alberto Vendramini
+3995,Cyril Besnard
+3996,Loïc Chorvot
+3997,Alain Fondrille
+3998,Brad Ross
+3999,Joshua DeBonis
+4000,Nikola Risteski
+4001,Darren Grundorf
+4002,Tom Zimmermann
+4003,Vincent Jouanneau
+4004,Jean-Pierre Nicolas
+4005,Greg Olotka
+4006,Wei-Min Ling
+4007,Prospero Hall
+4008,Ben Lundquist
+4009,Jeff Beck (II)
+4010,Jose Antonio Abascal Acebo
+4011,Dani Gómez
+4012,Shayne Logan
+4013,Yoshihiro Oneda
+4014,Shaun Graham
+4015,Scott Huntington
+4016,Zong-Hua Yang (Bob)
+4017,MJ Newman
+4018,AL García
+4019,Andrew Fischer
+4020,Eli Lester
+4021,Kwaji
+4022,Daichi Okano
+4023,Kito Shinma
+4024,ｱｷﾋﾛｲﾄｵ (Akihiro Itoh)
+4025,Mark Pearson
+4026,Jo Pearson
+4027,Simon Pearson
+4028,Sam-goo
+4029,Johan Benvenuto
+4030,Nicolas Bourgoin
+4031,Jean-Thomas Rioux
+4032,Étienne Rioux
+4033,Diha
+4034,Petras Vaznelis
+4035,Adam Watts
+4036,Matthew Austin
+4037,Mariusz Milewski
+4038,Cyril Blondel
+4039,Jim Dratwa
+4040,Marc Rodrigue (II)
+4041,Robert Yates
+4042,"Dominik ""Lir"" Mucha"
+4043,"Marcin ""Wis"" Wisthal"
+4044,Michał Gołębiowski
+4045,Yohan Goh
+4046,Tony Chen
+4047,Gary Kagan
+4048,Jakob Andrusch
+4049,Frank West
+4050,Bryan Sloan
+4051,Kalle Malmioja
+4052,Eli Håkansson
+4053,Rob Cramer
+4054,Krzysztof Piskorski
+4055,Marcin Świerkot
+4056,Connor Reid
+4057,Arno Maesen
+4058,Emmanuel Manuro
+4059,Clint Bohaty
+4060,Dieter Stein
+4061,Ryan Iler
+4062,Jason Slingerland
+4063,Shanna Germain
+4064,Tomáš Bachtík
+4065,Tomáš Felcman
+4066,Andrés J. Voicu
+4067,Jamie Vrbsky
+4068,Deejay Wheelie Bag
+4069,Daniel Schloesser
+4070,Chris Cantrell
+4071,Rick Ernst
+4072,Stone Librande
+4073,Prashant Saraswat
+4074,Nathan Tiras
+4075,Josh Cherry
+4076,JT Dekker
+4077,Roman Bryan White
+4078,Leandro Félix
+4079,Hans Beeftink
+4080,Christophe Madura
+4081,Alex Olteanu
+4082,Víctor Samitier
+4083,Brendan Evans
+4084,Maciej Drewing
+4085,Krzysztof Głośnicki
+4086,Stewart Gibbs
+4087,Kasper Lapp
+4088,Matt Lohse
+4089,Keith Tracton
+4090,Jason Anarchy
+4091,Andrew Platt
+4092,Stuart Platt
+4093,Jennifer Ellis
+4094,Can Adatepe
+4095,Pedro Mendoza
+4096,Sean Äaberg
+4097,Eric Radey
+4098,Richard Keene
+4099,Dann Kriss
+4100,Ref Tom Green
+4101,Danny Lott
+4102,Andy Couch
+4103,Dylan Howard Cromwell
+4104,Andreas Spies
+4105,Kelly North Adams
+4106,Kentaro Yazawa (矢沢 賢太郎)
+4107,Yoann Bugny
+4108,Thomas Maufroid
+4109,Jonathan Chaffer
+4110,Chris Anderson
+4111,Pat Piper
+4112,Dan Hundycz
+4113,Marc LeBlanc
+4114,Kare Jantunen
+4115,Hans-Peter Stoll
+4116,Paul Kluka
+4117,David Wilkinson
+4118,Ben Hoban
+4119,Alex Wynnter
+4120,Jason Medina
+4121,Nicole Jekich
+4122,Luke Turpeinen
+4123,Marc Paquien
+4124,Joe Bradford
+4125,Mike Bertucelli
+4126,François Vander Meulen
+4127,Kat Kimoundri
+4128,Nathan Loos
+4129,Jonathan Mariucci
+4130,Raymond Chandler III
+4131,Guillaume Mazoyer
+4132,Galladur
+4133,Henri Pym
+4134,Bryan Merlonghi
+4135,Justin D. Jacobson
+4136,Naotaka Shimamoto
+4137,Yoshiaki Tomioka
+4138,Randall Hoyt
+4139,Keith Donaldson
+4140,Dox Lucchin
+4141,Pedro Latro
+4142,Florian Sirieix
+4143,Vincent Goyat
+4144,Nigel Kennington
+4145,Brandon Beran
+4146,Thomas Filippi
+4147,Gary Paitre
+4148,Barantas
+4149,Lisa Eskue
+4150,Søren Schaffstein
+4151,Joseph Z Chen
+4152,Justin Faulkner
+4153,Karen Boginski
+4154,Jody Boginski-Barbessi
+4155,"Kenneth C. Shannon, III"
+4156,Sean Rumble
+4157,Nate Chatellier
+4158,Manny Trembley
+4159,Shogo Kuroda
+4160,Ryan Lambert
+4161,Jason Harner
+4162,Matthew Ransom
+4163,Serge Macasdar
+4164,Janice Turner
+4165,Stu Turner
+4166,Delphine Lemonnier
+4167,Scott DeMers
+4168,Robert DeLeskie
+4169,Antonin Boccara
+4170,Denis Sauvage
+4171,Andrew Rader
+4172,Zachary Huff
+4173,Stan Kordonskiy
+4174,Dante Lauretta
+4175,Ian Zang
+4176,Vas Obeyesekere
+4177,Hjalmar Hach
+4178,Martin Pflieger
+4179,Bartosz Pluta
+4180,Artur Salwarowski
+4181,西村裕 (Hiroshi Nishimura)
+4182,Alexandre Aboud
+4183,Danilo de Alcantara
+4184,Clayton Machado
+4185,Jan Kirschner
+4186,Marta Ciaccasassi
+4187,Joe Hopkins
+4188,John Kean
+4189,James Derek Harris
+4190,Stuart Tonge
+4191,Manny Vega
+4192,Chris Vorder Bruegge
+4193,Bruce Mansfield
+4194,Rémi Saunier
+4195,Derek Weston
+4196,Brian Kelley
+4197,Casey Sershon
+4198,Cédric Barbé
+4199,Petter Schanke Olsen
+4200,Brian Lewis
+4201,Martin Boisselle
+4202,Nathaniel Yamaguchi
+4203,Dekan Wheeler
+4204,Ryan Leininger
+4205,Andrew Doull
+4206,Jon Manker
+4207,Antoine Morfan
+4208,Thomas Rofidal
+4209,Juan Carlos Cebrián
+4210,Nicolás Eskubi
+4211,Pablo Rodríguez
+4212,Shannon Kelly
+4213,Tommaso Mondadori
+4214,Alberto Parisi
+4215,Claude Lucchini
+4216,José Manuel Alvarez
+4217,Kevin Carmichael
+4218,Ken Maher
+4219,Philip Tootill
+4220,Allysha Tulk
+4221,M. Craig Stockwell
+4222,Tim Heerema
+4223,Nathalie Saunier
+4224,David Perez (II)
+4225,Przemysław Rymer
+4226,Jakub Łapot
+4227,Paco Gómez
+4228,Ali Hajighafouri
+4229,Janice Baker
+4230,Dario Dordoni
+4231,Jeremie Torton
+4232,Vincent Vergonjeanne
+4233,Bård Tuseth
+4234,Michał Jagodziński
+4235,Yoshiyuki Arai (あらいよしゆき)
+4236,Alain Luttringer
+4237,Hsu Wun Hao
+4238,Scot Eaton
+4239,W. David MacKenzie
+4240,Erik Winkelman
+4241,W.M. Akers
+4242,Laurence Gamelin
+4243,Philippe Gamelin
+4244,Scott Allen Czysz
+4245,Andreas Schleicher
+4246,Luke Seinen
+4247,David Sanders
+4248,Maarten de Schrijver
+4249,John Hex Carter
+4250,Mat Nicholson
+4251,Marc Neidlinger
+4252,Raul Lopez Gamiz
+4253,Juan Carlos Ruiz
+4254,Jeremy Commandeur
+4255,Franklin H. J. Kenter
+4256,Stefan Godot
+4257,Toshiki Sato
+4258,Angelo de Maio
+4259,Thomas Dagenais-Lespérance
+4260,Lorenzo Lupi
+4261,Brad Pye
+4262,James Sheahan
+4263,Andrew Hanson
+4264,Roberto Pisonero Trapote
+4265,Hoby Chou
+4266,Vienna Chou
+4267,Jason Mowery
+4268,Chase Williams
+4269,Dylan Birtolo
+4270,Talon Coleman
+4271,Ralph Querfurth
+4272,John Fiore
+4273,Philippe Tapimoket
+4274,Samuel Bryant
+4275,Gwen Ruelle
+4276,Elie Ballas
+4277,Ben Kaplan
+4278,Elliot Tebele
+4279,Denis Plastinin
+4280,Joe Van Wetering
+4281,Adam Collins
+4282,Chad Elkins
+4283,Chad Head
+4284,Randy Romig
+4285,Don Riddle
+4286,Daniel Zayas
+4287,Thorbjørn Christensen
+4288,Christoffer Kyst
+4289,Kris Van Beurden
+4290,Theo K. Mavraganis
+4291,Alex Crispin
+4292,Thomas Pike
+4293,James Shelton
+4294,Ryohei Kurahashi
+4295,J. Arthur Ellis
+4296,Andrea Mezzotero
+4297,Mike Hinson
+4298,Wouter van Strien
+4299,Rob Lemon
+4300,Tim Armstrong (II)
+4301,Josh Wood
+4302,Nicolas Guibert
+4303,Mark Tuck
+4304,James Van Niekerk
+4305,Paweł Niziołek
+4306,Jarosław Wajs
+4307,Todd Walsh
+4308,Peter Rustemeyer
+4309,Danilo Sabia
+4310,Rafał Bagiński
+4311,Jog Kung
+4312,Huang Yi Ming
+4313,紅陽 (Kouyou)
+4314,Hegedűs Csaba
+4315,Yven Nogicatt
+4316,Fabrice Lamouille
+4317,Marcel Lupin
+4318,Duncan Molloy
+4319,Kevin Nesbitt
+4320,Alara Cameron
+4321,Daniel Aronson
+4322,Daryl Chow
+4323,Mike Harrison-Wood
+4324,Chris MacLennan
+4325,Fabrice Mazza
+4326,Arnaud Ladagnous
+4327,Przemek Wojtkowiak
+4328,Carlo Bortolini
+4329,David Y. Stephenson
+4330,Daniel G. Stephenson
+4331,Chris Bryan
+4332,Malachi Ray Rempen
+4333,Maxime Rioux
+4334,Phil Hazelton
+4335,Konstantin Domashev
+4336,Jen Igartua
+4337,Jade Shames
+4338,Kat Thek
+4339,Anthony Coffey
+4340,Gabriel Leow
+4341,David Harvey
+4342,Alberto Abal
+4343,Jesús Fuster
+4344,David Rosillo
+4345,Hiroshi Kawamura (川村 有)
+4346,Pierre Steenebruggen
+4347,Erwan Morin
+4348,Yoni Skolnik
+4349,Jan Wagner
+4350,Liu Xiao
+4351,Majdi Badri
+4352,Zeke Walker
+4353,Dan Hallagan
+4354,Grzegorz Arabczyk
+4355,Terry Cheung
+4356,Adam Porter
+4357,Dan Machado
+4358,Luis Machado
+4359,Jonathan Phillips-Bradford
+4360,Luca Ricci
+4361,AJ Lambeth
+4362,Dave Myers
+4363,Hervé Lemaître
+4364,Ben Goldman
+4365,Brian O'Neill
+4366,Eduardo García Martín
+4367,Vincent Bidault
+4368,James O'Connor
+4369,Martyn Poole
+4370,Nathan I. Hajek
+4371,Ralph Bienert
+4372,Dane Beltrami
+4373,Ben Eisner
+4374,Luke Eddy
+4375,Sophia Wagner
+4376,江神 号 (Go Ejin)
+4377,Benoit Turpin
+4378,Sherwin Matthews
+4379,Corey Wright
+4380,Fneup
+4381,Nate Bivins
+4382,Daniel Fremgen
+4383,Michael Luu
+4384,Kamil Langie
+4385,Ramy Badie
+4386,Casey Hill
+4387,Douglas Hill
+4388,Victor Amanatidis
+4389,Haig Tahta
+4390,Eric Claverie
+4391,Jordan Sorenson
+4392,Tim Rogasch
+4393,Roland MacDonald
+4394,Sky Huang
+4395,Aditya Batura
+4396,Fendy Lieanata
+4397,Lim Jia Xuan
+4398,Seah Tat Leong
+4399,Molly Glover
+4400,Dennis Rappel
+4401,Tim Flanders
+4402,Annie VanderMeer Mitsoda
+4403,Greg Spyridis
+4404,Smoox Chen
+4405,Nagy Balázs
+4406,Marco Legato
+4407,Francesco Testini
+4408,Florent Toscano
+4409,Giovanni Fiore
+4410,Keith Ferguson
+4411,Fabio Visintin
+4412,Morten Bonavent
+4413,Alexander Bonavent
+4414,Aaron Hanna
+4415,Hadi Barkat
+4416,Lena Burkhardt
+4417,Nils Nilsson
+4418,Rhys ap Gwyn
+4419,Ken Franklin
+4420,Alexis Allard
+4421,István Pócsi
+4422,Frigyes Schőberl
+4423,Martin Bruun Pedersen
+4424,Stefan Brakman
+4425,Michael Fox (II)
+4426,Nick Halper
+4427,Travis D. Hill
+4428,S J Macdonald
+4429,Norbert Abel
+4430,Michael Erisman
+4431,Martin Knight
+4432,Jérémy Ducret
+4433,Francesco Axis Mundi
+4434,Enrica Axis Mundi
+4435,Erica Bouyouris
+4436,Max Kleinschroth
+4437,Philipp Rösch
+4438,Tilman Schneider
+4439,Pepijn van Loon
+4440,Konrad Sosiński
+4441,Rafał Szwelicki
+4442,Kevin Bertram
+4443,Kathi Kappler
+4444,Guido Albini
+4445,Aaron Vanderbeek
+4446,David Goh
+4447,Raúl Fernández Aparicio
+4448,Nick Case
+4449,Michal Vitkovsky
+4450,David Cicurel
+4451,Dan Blanchett
+4452,Satoru Nakamura (中村聡)
+4453,Marco Montanaro
+4454,Laura Dorila
+4455,Giuliano Draguleanu
+4456,Noah Cohen
+4457,Brian Neff
+4458,Peter Joustra
+4459,Wayne Abela
+4460,Colin Young
+4461,Greg Mahler
+4462,Rémi Amy
+4463,Sarah Kennington
+4464,Tony Miller
+4465,John Prather
+4466,Chu-Lan Kao
+4467,Steven Medway
+4468,J.B. Howell
+4469,Adam Wyse
+4470,Aya Taguchi
+4471,Roman Hladík
+4472,Petr Mikša
+4473,Jonathan Favre-Godal
+4474,Haakon Gaarder
+4475,Víctor Manuel Hernández Román
+4476,Joe Gandara
+4477,Takashi Saito
+4478,Matt Dembek
+4479,VPJ Arponen
+4480,Danielle Deley
+4481,Lindsey Sherwood
+4482,Nathan Thornton
+4483,Eric Foster
+4484,Alex Foster
+4485,William Foster
+4486,Claudia Partenheimer
+4487,Ralf Partenheimer
+4488,Henry Audubon
+4489,Katja Stremmel
+4490,Jean-François Gauthier
+4491,Sophie Williams
+4492,Paul LaPorte
+4493,Chris Neuman (II)
+4494,Frank Liu
+4495,Hung-Yang Shen
+4496,Shuky
+4497,Cédric Asna
+4498,Wolfgang Warsch
+4499,Oliver Richtberg
+4500,Alexandre Emerit
+4501,Adrián Jiménez Pascual
+4502,Arch Stanton
+4503,Peter Jürgensen
+4504,Charlie Cleveland
+4505,Przemysław Fornal
+4506,Kajetan Kusina
+4507,Mateusz Pitulski
+4508,Kamil Rogowski
+4509,Robin Gibson
+4510,Mathieu Aubert
+4511,Jared Saramago
+4512,Dimitri Perrier
+4513,Ivan Lashin
+4514,Jon Cohn
+4515,Anthony Combrexelle
+4516,Gabriel Durnerin
+4517,Ludovic Papaïs
+4518,Jared A. Sorensen
+4519,Gustavo Adolfo Cuadrado
+4520,Hal Duncan
+4521,Ruth Veevers
+4522,Romain Chastan
+4523,Scott Van Essen
+4524,Ian Moss
+4525,Daniel Fehr
+4526,Tom Lang
+4527,Martí Lucas Feliu
+4528,Josep Izquierdo Sánchez
+4529,Paweł Szewc
+4530,Matt Fantastic
+4531,Bill Lasek
+4532,Alexander Kneepkens
+4533,Brent Dickman
+4534,Patrick Marino
+4535,Dave Neale
+4536,Antony Proietti
+4537,Zé Mendes
+4538,Allan Kirkeby
+4539,Catherine Stippell
+4540,Jordy Adan
+4541,Aaron Andrew Wilson
+4542,Fabian Fischer
+4543,Dario Reinhardt
+4544,Alex Butler
+4545,Marc Dür
+4546,Samuel Luterbacher
+4547,Elio Reinschmidt
+4548,Jeff Chin
+4549,Andrew Nerger
+4550,Erin Escobedo
+4551,Maurizio Vergendo
+4552,Steve Margetson
+4553,Martin Grider
+4554,Ryan Sturm
+4555,Eloi Pujadas
+4556,Helge Meissner
+4557,Anna Wermlund
+4558,Marco Mingozzi
+4559,Tommaso Battista
+4560,Malorie Laukat
+4561,Chad DeShon
+4562,Muneyuki Yokouchi (横内宗幸)
+4563,yio
+4564,John Baluci
+4565,Jon Simantov
+4566,Adam Chunn
+4567,Woody Hutsell
+4568,Balázs Bodnár
+4569,Masaki Suga (須賀 正樹)
+4570,Ian Vincent
+4571,Mel Primus
+4572,Michael Guigliano
+4573,Jeff Krause
+4574,Tim W. K. Brown
+4575,Louis Lafair
+4576,Joshua Lafair
+4577,Becca Lafair
+4578,Renato Silva Sasdelli
+4579,Dan Kazmaier
+4580,Connie Kazmaier
+4581,Jakub Caban
+4582,Bartosz Idzikowski
+4583,Magdalena Śliwińska
+4584,Matt Green
+4585,Sam Mercer
+4586,Jeremy Stoltzfus
+4587,Tomas Härenstam
+4588,Nils Karlén
+4589,Martin Takaichi
+4590,Scott Petersen
+4591,Ross Mortell
+4592,Dave Campbell (II)
+4593,Jerome Demeyere
+4594,Damien Fleury
+4595,Alain Pradet
+4596,Robert A. Kamp
+4597,Orlando Sá
+4598,Noah Miller
+4599,Peter Andrew Ryan
+4600,James William Ryan
+4601,Roberto Corbelli
+4602,David Fröjmark
+4603,Per Abrahamsson
+4604,Sergio Roscini
+4605,Manuel Agustín Burrueco Pizarro
+4606,Txarli Factory
+4607,Luis Ranedo
+4608,Adam McCrimmon
+4609,Jordan Miller
+4610,Jason Dinger
+4611,Ryan Heilman
+4612,Dave Shaw (II)
+4613,Tomislav Cipcic
+4614,Eric Raué
+4615,Alexandar Ortloff
+4616,Edmund McMillen
+4617,Matt Chapman
+4618,Mike Chapman
+4619,Johann Favazzo
+4620,Al Leduc
+4621,Callin Flores
+4622,Chris Antony
+4623,Pavel Atamanchuk
+4624,Frank Meyer
+4625,丸田ともゆき (Tomoyuki Maruta)
+4626,Ji Hua Wei
+4627,Corry Damey
+4628,Jan Schmidt
+4629,Fabio Tola
+4630,Ryan Courtney
+4631,佐山貴亮 (Takaaki Sayama)
+4632,荒尾 俊樹 (Toshiki Arao)
+4633,Davide Ghelfi
+4634,Nick Metzler
+4635,Alexis Campart
+4636,Kamil 'Sanex' Cieśla
+4637,Jonny Pac
+4638,Citie Lo
+4639,Daniel Lansdown
+4640,Pete Walsh
+4641,Alice Davis
+4642,Leo Almeida
+4643,Zain Memon
+4644,Steve Nix
+4645,Olivier Bourgeois
+4646,Jan Březina
+4647,Martin Hrabálek
+4648,Michal Požárek
+4649,Elizabeth Hargrave
+4650,Robin David
+4651,Ismaël Perrin
+4652,Győri Zoltán Gábor
+4653,Yu Wang
+4654,Federico Tini
+4655,Alessandro Veracchi
+4656,Joel Lewis
+4657,Damir Khusnatdinov
+4658,Germain Winzenschtark
+4659,Al Hadîn
+4660,Marco Garavaglia
+4661,P.S. Martensen
+4662,Apolline Jove
+4663,Giacomo Neri
+4664,Riccardo Neri
+4665,Riccardo Parmeggiani
+4666,Michael Loth
+4667,Nicolas Badoux
+4668,Maxime Babad
+4669,Dominic Michael H.
+4670,Michal Mikeš
+4671,Adam Spanel
+4672,James Schoch
+4673,Jordan Comar
+4674,Roscoe Wetlaufer
+4675,Andreas Wilde
+4676,Ken Valles
+4677,Stefano Negro
+4678,Jeroen Vandersteen
+4679,Fabrice Lamidey
+4680,Darren Terpstra
+4681,Rita Modl
+4682,Alexander Krys
+4683,Okabenius
+4684,Oscar Bribian
+4685,Cory O'Brien
+4686,Jeremy Falger
+4687,Milan Lefferts
+4688,Ivan Escalante
+4689,Stavros Polyviou
+4690,Gary Alaka
+4691,Rob Chew
+4692,Jon Kang
+4693,Scott R. Smith
+4694,Josh Wielgus
+4695,Christian Kruchten
+4696,Julián Pombo
+4697,Brian Garber
+4698,Zoe Lee
+4699,Nathan Vermeulen
+4700,L'Atelier
+4701,Jonathan Algaze
+4702,Sandro Dall'Aglio
+4703,Tove Jomer
+4704,Pablo Jomer
+4705,Jacob Westerlund
+4706,Daniel Newman
+4707,Jeffrey CCH
+4708,Mike Horton
+4709,George Skourtis
+4710,Michael Loyko
+4711,Tim Sharville
+4712,Russ Law
+4713,Johannes Goupy
+4714,Phil Vizcarro
+4715,Brendan Stern
+4716,Florian Pfab
+4717,Martin Řehořík
+4718,Peter McPherson
+4719,Zemilio
+4720,Mathieu Casnin
+4721,Ronald Halliday
+4722,Gary Dworetsky
+4723,Costa
+4724,Rôla
+4725,David Simide
+4726,Andy Clautice
+4727,Yogi Shinichi (与儀新一)
+4728,Aaron Burghard
+4729,Miguel Martinez
+4730,Nick Shaw
+4731,Yasushi Nakaguro
+4732,Gerart de Haan
+4733,Kristian Karlberg
+4734,Luka Krleža
+4735,Diego Fonseca
+4736,Danilo Guidi
+4737,Emma Hobday
+4738,Nicholas Yu
+4739,Julien Griffon
+4740,Nicolas De Oliveira
+4741,Grace Holdinghaus
+4742,Michael Pittre
+4743,Christina Pittre
+4744,Bojan Prakljacic
+4745,Liberty Kifer
+4746,Austin Harrison
+4747,Max Anderson
+4748,Zac Dixon
+4749,Richard Yaner
+4750,Ben Bateson
+4751,Markus Schleininger
+4752,Philippe Latarse
+4753,Vincent Brugeas
+4754,Guilhem Gautrand
+4755,Evan Singh
+4756,Tsuyoshi Hashiguchi (はしぐち つよし)
+4757,Matt Simpson
+4758,Antonin Merieux
+4759,Wojciech Grajkowski
+4760,Greg Favro
+4761,Jean-François Rochas
+4762,Tony Fanchi
+4763,Fabien Tanguy
+4764,Manolis Vranas
+4765,Jamie Sajdak
+4766,Helana Hope
+4767,Jeff Bazarko
+4768,Tomáš Uhlíř
+4769,Ayden Lowther
+4770,Matt Dunn
+4771,Michael Mihealsick
+4772,Jeff Gum
+4773,Aleksander Jagodziński
+4774,Yaniv Kahana
+4775,Oren Shainin
+4776,German Tikhomirov
+4777,Etienne Dubois-Roy
+4778,Pascale Brassard
+4779,Molly Johnson
+4780,Robert Melvin
+4781,Shawn Stankewich
+4782,Micah Sawyer
+4783,Ondra Skoupý
+4784,Marek Tupy
+4785,Kevin Spak
+4786,Quentin Vernet
+4787,Sean Fletcher
+4788,Hani Chang
+4789,Gunho Kim
+4790,Gerard Ascensi
+4791,Ferran Renalias
+4792,Pablo Garaizar
+4793,John Velgus
+4794,Jose Ramón Palacios
+4795,Jonathan Woodard (II)
+4796,Romain Lesiuk
+4797,Yann Hilaire
+4798,Paula Henning
+4799,Robert Henning
+4800,Carl Van Ostrand
+4801,Drake Villareal
+4802,Andrea Candiani
+4803,Colin Webster
+4804,Josh Katz
+4805,Evan Katz
+4806,Michiel de Wit
+4807,Esteban Fernandez
+4808,Matthew Aslin
+4809,Aristide Bruyant
+4810,Yohan Servais
+4811,Jens Merkl
+4812,David Alberto Diaz
+4813,Szymon Maliński
+4814,Adrian Orzechowski
+4815,Marcin Łączyński
+4816,Charles Bossart
+4817,Artem Lis
+4818,Carsten Lauber
+4819,DigiSprite
+4820,DuGuWei
+4821,Kamil Jarząbek
+4822,Paweł Stobiecki
+4823,Jan Truchanowicz
+4824,Łukasz Włodarczyk
+4825,Eric Mosso
+4826,Andy Niggles
+4827,Federico Pierlorenzi
+4828,Alexander Peshkov
+4829,Ekaterina Pluzhnikova
+4830,Justin Grey
+4831,Dom Rougier
+4832,Muntsa Corbella
+4833,Gustavo Mariano
+4834,Scott Houser
+4835,James DuMond
+4836,Don Ullman
+4837,Sylas
+4838,Marc Voyer
+4839,Michael Bevilacqua
+4840,Kevin Russ
+4841,Ricardo Jorge Gomes
+4842,Eric Slauson
+4843,Ivan Tuzovsky
+4844,Lucas Gentry
+4845,Thor Egil Braadland
+4846,Chihiro Mori
+4847,Christian Stöhr
+4848,Daniela Stöhr
+4849,Cornelius Cremin
+4850,Pawel Mazur
+4851,Dirk Sommer
+4852,Jesús Otero
+4853,Anthony Howgego
+4854,Florian Grenier
+4855,Atakan Cankorur
+4856,Meriç Tanzer
+4857,Tuna Pamir
+4858,Danilo Festa
+4859,David Vaquero
+4860,Alexandre Uboldi
+4861,Victoria Caña
+4862,Stephanie Straw
+4863,Michael Boggs
+4864,Caleb Grace
+4865,Will Pagani
+4866,Will Shick
+4867,Will Leaf
+4868,Inge van Dasselaar
+4869,Hugo Kawamata
+4870,Clayton Hargrave
+4871,Adam Hill
+4872,Nouri Khalifa
+4873,Chang Yu Di
+4874,Ku Chun Wei
+4875,Wang Liang
+4876,Adrien Hesling
+4877,Axel Hesling
+4878,Ken Jennings
+4879,David Amorin
+4880,Ramón Redondo
+4881,José Manuel Fernández Aguilera
+4882,Raman Hryhoryk
+4883,Jean Philippe Sahut
+4884,Yann Dentil
+4885,Florian Ortlepp
+4886,Helmut Ortlepp
+4887,Zach Moore
+4888,Kevin Delp
+4889,Melissa Delp
+4890,Jon Merchant
+4891,Foxtrot Games
+4892,Nikolay Aslamov
+4893,James Emmerson
+4894,Jesus Alvarez
+4895,Laura Severino
+4896,Alessandro Manuini
+4897,Jonathan Panada
+4898,Giulia Tamagni
+4899,Tom Mattson
+4900,Carlos Michán Amado
+4901,Kei Kajino (梶野 桂)
+4902,Adrian Kerrihard
+4903,Jan Madejski
+4904,Wai Yee
+4905,James Allen
+4906,Mark Stockton-Pitt
+4907,Robert Plesowicz
+4908,Kevin Rodgers
+4909,Claude Sirois
+4910,Armando Canales
+4911,Esteban Bauza
+4912,Jason Chung
+4913,Chris Gehring
+4914,James White
+4915,Merry Trzewiczek
+4916,Weronika Spyra
+4917,John Grümph
+4918,Jack Polonka
+4919,Mike Lemick
+4920,Ralph Shelton
+4921,Ÿøssef Fårhi
+4922,Guilaine Didier
+4923,Luna Marie
+4924,Nicola Saggini
+4925,Yusuke Matsumoto
+4926,Rob Sparks
+4927,Markéta Bláhová
+4928,Tadeáš Spousta
+4929,Randy Flynn
+4930,Marcello Bertocchi
+4931,Ute Wielandt
+4932,Julio E. Nazario
+4933,Martin Doležal
+4934,Ryan Schapals
+4935,Michael Kindt Dalzen
+4936,Maxence Vaché
+4937,Mike Georgiou
+4938,Rob Newton
+4939,Ray Arrastia
+4940,Brent Evans
+4941,Keith Hann
+4942,Dani Seguí
+4943,Alberto Millán
+4944,Geonil
+4945,Dean Morris
+4946,Juliane Voorgang
+4947,Joachim Thôme
+4948,Alban Nanty
+4949,Matthieu Verdier
+4950,Ikhwan Kwon
+4951,Jakub Poczęty
+4952,Rob Fisher
+4953,Dan Halstad
+4954,Head Quarter Simulation Game Club
+4955,Andrea Sbragia
+4956,Anthony Nouveau
+4957,Mathieu Bossu
+4958,Kyle Key
+4959,Cyrille Allard
+4960,Brian Burgoyne
+4961,Grégory Grard
+4962,Aurélien Picolet
+4963,David GJ
+4964,Gaetano Cavallaro
+4965,Keith Piggott
+4966,Mandela Fernandez-Grandon
+4967,Jérémie Chassaing
+4968,Quentin de Cagny
+4969,Emma Larkins
+4970,J. Evan Raitt
+4971,Marc Lagroy
+4972,Jérémy Fraile
+4973,Jeremy Koch
+4974,Périnne Kurtz
+4975,Arnaud Pincemaille
+4976,Zoltán Simon
+4977,Caezar Al-Jassar
+4978,Simon Milburn
+4979,Scott Brady
+4980,Gérald Cattiaux
+4981,Banana Chan
+4982,T. Alex Davis
+4983,Dustin Dobson
+4984,Marco Rava
+4985,Simona Greco
+4986,Romain Caterdjian
+4987,Anthony Perone
+4988,Bobby Hill
+4989,Pedro Santos Silva
+4990,Christopher Ryan Chan
+4991,Chris McMahon
+4992,Rosswell Saunders
+4993,Jason Holt
+4994,Paul Abrahams
+4995,Luke Badger
+4996,Andy Richdale
+4997,Joshua Van Laningham
+4998,Jan M. Gonzalez
+4999,Ralph Rosario
+5000,Joe Slack
+5001,Gang Wang
+5002,Xiang Gao
+5003,Aaron Mesburne
+5004,Kristian Fosh
+5005,Rich Coombes
+5006,Dan Penn
+5007,Jesús Fuentes
+5008,Elwen
+5009,Mín
+5010,Clarissa A. Wilson
+5011,Travis P Jones
+5012,Stephen Louis
+5013,Tony Mayer
+5014,Rachel Rusk
+5015,Sarah Addison
+5016,Joosep Simm
+5017,Kaido Koort
+5018,Martin Paroll
+5019,Silver Türk
+5020,Thomas Dupont
+5021,Nick Prueher
+5022,Allie Jennings
+5023,Adam Buckingham
+5024,John Brieger
+5025,Brandon Perdue
+5026,David Spada
+5027,David McGregor
+5028,Marissa Misura
+5029,Dennis K. Chan
+5030,Sebastian Fitzek
+5031,Team Identity
+5032,Fabien Gridel
+5033,Airu Sato
+5034,Andreas Müller
+5035,Markus Müller (II)
+5036,Raphael Stocker
+5037,The Trolls
+5038,Åsmund Svensson
+5039,Stefan Kraft
+5040,Moreno Vogel
+5041,Marco Schaub
+5042,totsuca chuo
+5043,Kevin Ellenburg
+5044,Kara Centell-Dunk
+5045,Sebastien Duverger Nedellec
+5046,Paul Halter
+5047,Neil Patrick Harris
+5048,Nathan Meunier
+5049,Neil Kimball
+5050,Paweł Samborski
+5051,Friedemann Findeisen
+5052,Grzegorz Kobiela
+5053,Connor Wake
+5054,Aske Christiansen
+5055,Daniel Piechnick
+5056,Alexander Schmidt (II)
+5057,François Romain
+5058,Dr. Hans Joachim Höh
+5059,Christof Schilling
+5060,Pablo Céspedes
+5061,Víctor Hugo Cisternas
+5062,Eric Barone
+5063,Stevo Torres
+5064,Léandre Proust
+5065,Erik Andersson Sundén
+5066,Francesco Rugerfred Sedda
+5067,Jon-Paul Jacques
+5068,Katarzyna Cioch
+5069,Wojciech Wiśniewski
+5070,Jack Reda
+5071,AC Atienza
+5072,Michael Sanfilippo
+5073,Mathias Wigge
+5074,Stefan Bauer
+5075,Marvin Hegen
+5076,Christian Kudahl
+5077,Rory Muldoon

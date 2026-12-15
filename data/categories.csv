@@ -1,0 +1,104 @@
+category_id,category_name,category_type
+1,Economic,detailed
+2,Negotiation,detailed
+3,Political,detailed
+4,Strategy,broad
+5,Card Game,detailed
+6,Fantasy,detailed
+7,Thematic,broad
+8,Abstract Strategy,detailed
+9,Medieval,detailed
+10,Abstract,broad
+11,Family,broad
+12,Ancient,detailed
+13,Territory Building,detailed
+14,Combinatorial,broad
+15,Civilization,detailed
+16,Exploration,detailed
+17,Travel,detailed
+18,Farming,detailed
+19,Mythology,detailed
+20,Bluffing,detailed
+21,Science Fiction,detailed
+22,Collectible Components,detailed
+23,Dice,detailed
+24,Fighting,detailed
+25,Print & Play,detailed
+26,Customizable,broad
+27,Maze,detailed
+28,Miniatures,detailed
+29,Racing,detailed
+30,American West,detailed
+31,City Building,detailed
+32,Adventure,detailed
+33,Wargame,detailed
+34,Wargame,broad
+35,Space Exploration,detailed
+36,Renaissance,detailed
+37,Modern Warfare,detailed
+38,Humor,detailed
+39,Electronic,detailed
+40,Dungeon Crawler,broad
+41,Horror,detailed
+42,Novel-based,detailed
+43,Cooperative,broad
+44,Aviation / Flight,detailed
+45,Movies / TV / Radio theme,detailed
+46,Party Game,detailed
+47,Party,broad
+48,Memory,detailed
+49,Puzzle,detailed
+50,Real-time,detailed
+51,Industry / Manufacturing,detailed
+52,World War II,detailed
+53,American Civil War,detailed
+54,Age of Reason,detailed
+55,World War I,detailed
+56,Trains,detailed
+57,Animals,detailed
+58,Children's Game,detailed
+59,Children,broad
+60,Nautical,detailed
+61,Pirates,detailed
+62,Murder/Mystery,detailed
+63,Transportation,detailed
+64,Prehistoric,detailed
+65,Sports,detailed
+66,Deduction,detailed
+67,Word Game,detailed
+68,Action / Dexterity,detailed
+69,Game System,detailed
+70,Spies/Secret Agents,detailed
+71,Mafia,detailed
+72,Zombies,detailed
+73,Comic Book / Strip,detailed
+74,Trivia,detailed
+75,Napoleonic,detailed
+76,Civil War,detailed
+77,American Indian Wars,detailed
+78,American Revolutionary War,detailed
+79,Post-Napoleonic,detailed
+80,Math,detailed
+81,Book,detailed
+82,Music,detailed
+83,Environmental,detailed
+84,Arabian,detailed
+85,Number,detailed
+86,Educational,detailed
+87,Religious,detailed
+88,n in a row,broad
+89,Video Game Theme,detailed
+90,Two players fighting games,broad
+91,Mature / Adult,detailed
+92,Pike and Shot,detailed
+93,Vietnam War,detailed
+94,Korean War,detailed
+95,Pick Them Up,broad
+96,Medical,detailed
+97,Fighting Top Games,broad
+98,Expansion for Base-game,detailed
+99,Tower Defense,broad
+100,Sandbox,broad
+101,MOBA,broad
+102,Escape Room Games,broad
+103,Print on Demand,broad

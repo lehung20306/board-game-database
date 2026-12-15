@@ -1,0 +1,201 @@
+location_id,name,district,city,country
+1,Demo Board Game Club 001,Binh Thanh,Ho Chi Minh City,Vietnam
+2,Demo Board Game Club 002,Hai Ba Trung,Hanoi,Vietnam
+3,Demo Board Game Club 003,District 1,Ho Chi Minh City,Vietnam
+4,Demo Board Game Club 004,Hai Chau,Da Nang,Vietnam
+5,Demo Board Game Club 005,Hai Ba Trung,Hanoi,Vietnam
+6,Demo Board Game Club 006,District 3,Ho Chi Minh City,Vietnam
+7,Demo Board Game Club 007,Hoan Kiem,Hanoi,Vietnam
+8,Demo Board Game Club 008,Dong Da,Hanoi,Vietnam
+9,Demo Board Game Club 009,Son Tra,Da Nang,Vietnam
+10,Demo Board Game Club 010,Dong Da,Hanoi,Vietnam
+11,Demo Board Game Club 011,Son Tra,Da Nang,Vietnam
+12,Demo Board Game Club 012,Hai Chau,Da Nang,Vietnam
+13,Demo Board Game Club 013,Ba Dinh,Hanoi,Vietnam
+14,Demo Board Game Club 014,Son Tra,Da Nang,Vietnam
+15,Demo Board Game Club 015,Hoan Kiem,Hanoi,Vietnam
+16,Demo Board Game Club 016,Hoan Kiem,Hanoi,Vietnam
+17,Demo Board Game Club 017,Dong Da,Hanoi,Vietnam
+18,Demo Board Game Club 018,Binh Thanh,Ho Chi Minh City,Vietnam
+19,Demo Board Game Club 019,Cau Giay,Hanoi,Vietnam
+20,Demo Board Game Club 020,District 3,Ho Chi Minh City,Vietnam
+21,Demo Board Game Club 021,Son Tra,Da Nang,Vietnam
+22,Demo Board Game Club 022,Son Tra,Da Nang,Vietnam
+23,Demo Board Game Club 023,Ba Dinh,Hanoi,Vietnam
+24,Demo Board Game Club 024,Son Tra,Da Nang,Vietnam
+25,Demo Board Game Club 025,District 1,Ho Chi Minh City,Vietnam
+26,Demo Board Game Club 026,Hai Ba Trung,Hanoi,Vietnam
+27,Demo Board Game Club 027,Hai Chau,Da Nang,Vietnam
+28,Demo Board Game Club 028,District 1,Ho Chi Minh City,Vietnam
+29,Demo Board Game Club 029,Dong Da,Hanoi,Vietnam
+30,Demo Board Game Club 030,District 1,Ho Chi Minh City,Vietnam
+31,Demo Board Game Club 031,District 3,Ho Chi Minh City,Vietnam
+32,Demo Board Game Club 032,District 3,Ho Chi Minh City,Vietnam
+33,Demo Board Game Club 033,Hoan Kiem,Hanoi,Vietnam
+34,Demo Board Game Club 034,Hai Chau,Da Nang,Vietnam
+35,Demo Board Game Club 035,District 1,Ho Chi Minh City,Vietnam
+36,Demo Board Game Club 036,District 1,Ho Chi Minh City,Vietnam
+37,Demo Board Game Club 037,Cau Giay,Hanoi,Vietnam
+38,Demo Board Game Club 038,Ba Dinh,Hanoi,Vietnam
+39,Demo Board Game Club 039,Dong Da,Hanoi,Vietnam
+40,Demo Board Game Club 040,Ba Dinh,Hanoi,Vietnam
+41,Demo Board Game Club 041,Cau Giay,Hanoi,Vietnam
+42,Demo Board Game Club 042,District 1,Ho Chi Minh City,Vietnam
+43,Demo Board Game Club 043,Dong Da,Hanoi,Vietnam
+44,Demo Board Game Club 044,Cau Giay,Hanoi,Vietnam
+45,Demo Board Game Club 045,Cau Giay,Hanoi,Vietnam
+46,Demo Board Game Club 046,Cau Giay,Hanoi,Vietnam
+47,Demo Board Game Club 047,Hai Chau,Da Nang,Vietnam
+48,Demo Board Game Club 048,Ba Dinh,Hanoi,Vietnam
+49,Demo Board Game Club 049,Hoan Kiem,Hanoi,Vietnam
+50,Demo Board Game Club 050,District 1,Ho Chi Minh City,Vietnam
+51,Demo Board Game Club 051,Son Tra,Da Nang,Vietnam
+52,Demo Board Game Club 052,Son Tra,Da Nang,Vietnam
+53,Demo Board Game Club 053,District 3,Ho Chi Minh City,Vietnam
+54,Demo Board Game Club 054,Dong Da,Hanoi,Vietnam
+55,Demo Board Game Club 055,Cau Giay,Hanoi,Vietnam
+56,Demo Board Game Club 056,Hai Ba Trung,Hanoi,Vietnam
+57,Demo Board Game Club 057,Son Tra,Da Nang,Vietnam
+58,Demo Board Game Club 058,Ba Dinh,Hanoi,Vietnam
+59,Demo Board Game Club 059,Son Tra,Da Nang,Vietnam
+60,Demo Board Game Club 060,Dong Da,Hanoi,Vietnam
+61,Demo Board Game Club 061,Brooklyn,New York,United States
+62,Demo Board Game Club 062,Lincoln Park,Chicago,United States
+63,Demo Board Game Club 063,Brooklyn,New York,United States
+64,Demo Board Game Club 064,Lincoln Park,Chicago,United States
+65,Demo Board Game Club 065,Ballard,Seattle,United States
+66,Demo Board Game Club 066,Lincoln Park,Chicago,United States
+67,Demo Board Game Club 067,Capitol Hill,Seattle,United States
+68,Demo Board Game Club 068,Manhattan,New York,United States
+69,Demo Board Game Club 069,Brooklyn,New York,United States
+70,Demo Board Game Club 070,Ballard,Seattle,United States
+71,Demo Board Game Club 071,Manhattan,New York,United States
+72,Demo Board Game Club 072,Lincoln Park,Chicago,United States
+73,Demo Board Game Club 073,Lincoln Park,Chicago,United States
+74,Demo Board Game Club 074,Loop,Chicago,United States
+75,Demo Board Game Club 075,Lincoln Park,Chicago,United States
+76,Demo Board Game Club 076,Lincoln Park,Chicago,United States
+77,Demo Board Game Club 077,Lincoln Park,Chicago,United States
+78,Demo Board Game Club 078,Capitol Hill,Seattle,United States
+79,Demo Board Game Club 079,Brooklyn,New York,United States
+80,Demo Board Game Club 080,Ballard,Seattle,United States
+81,Demo Board Game Club 081,Manhattan,New York,United States
+82,Demo Board Game Club 082,Ballard,Seattle,United States
+83,Demo Board Game Club 083,Brooklyn,New York,United States
+84,Demo Board Game Club 084,Brooklyn,New York,United States
+85,Demo Board Game Club 085,Brooklyn,New York,United States
+86,Demo Board Game Club 086,Capitol Hill,Seattle,United States
+87,Demo Board Game Club 087,Lincoln Park,Chicago,United States
+88,Demo Board Game Club 088,Brooklyn,New York,United States
+89,Demo Board Game Club 089,Ballard,Seattle,United States
+90,Demo Board Game Club 090,Capitol Hill,Seattle,United States
+91,Demo Board Game Club 091,Brooklyn,New York,United States
+92,Demo Board Game Club 092,Manhattan,New York,United States
+93,Demo Board Game Club 093,Manhattan,New York,United States
+94,Demo Board Game Club 094,Lincoln Park,Chicago,United States
+95,Demo Board Game Club 095,Manhattan,New York,United States
+96,Demo Board Game Club 096,Loop,Chicago,United States
+97,Demo Board Game Club 097,Manhattan,New York,United States
+98,Demo Board Game Club 098,Manhattan,New York,United States
+99,Demo Board Game Club 099,Lincoln Park,Chicago,United States
+100,Demo Board Game Club 100,Brooklyn,New York,United States
+101,Demo Board Game Club 101,Ballard,Seattle,United States
+102,Demo Board Game Club 102,Brooklyn,New York,United States
+103,Demo Board Game Club 103,Loop,Chicago,United States
+104,Demo Board Game Club 104,Manhattan,New York,United States
+105,Demo Board Game Club 105,Manhattan,New York,United States
+106,Demo Board Game Club 106,Brooklyn,New York,United States
+107,Demo Board Game Club 107,Manhattan,New York,United States
+108,Demo Board Game Club 108,Loop,Chicago,United States
+109,Demo Board Game Club 109,Brooklyn,New York,United States
+110,Demo Board Game Club 110,Manhattan,New York,United States
+111,Demo Board Game Club 111,Schwabing,Munich,Germany
+112,Demo Board Game Club 112,Kreuzberg,Berlin,Germany
+113,Demo Board Game Club 113,Mitte,Berlin,Germany
+114,Demo Board Game Club 114,Kreuzberg,Berlin,Germany
+115,Demo Board Game Club 115,Mitte,Berlin,Germany
+116,Demo Board Game Club 116,Altstadt,Munich,Germany
+117,Demo Board Game Club 117,Kreuzberg,Berlin,Germany
+118,Demo Board Game Club 118,Mitte,Berlin,Germany
+119,Demo Board Game Club 119,Mitte,Berlin,Germany
+120,Demo Board Game Club 120,Mitte,Berlin,Germany
+121,Demo Board Game Club 121,Mitte,Berlin,Germany
+122,Demo Board Game Club 122,Mitte,Berlin,Germany
+123,Demo Board Game Club 123,Altstadt,Munich,Germany
+124,Demo Board Game Club 124,Kreuzberg,Berlin,Germany
+125,Demo Board Game Club 125,Altstadt,Munich,Germany
+126,Demo Board Game Club 126,Altstadt,Munich,Germany
+127,Demo Board Game Club 127,Mitte,Berlin,Germany
+128,Demo Board Game Club 128,Kreuzberg,Berlin,Germany
+129,Demo Board Game Club 129,Mitte,Berlin,Germany
+130,Demo Board Game Club 130,Kreuzberg,Berlin,Germany
+131,Demo Board Game Club 131,Kreuzberg,Berlin,Germany
+132,Demo Board Game Club 132,Altstadt,Munich,Germany
+133,Demo Board Game Club 133,Kreuzberg,Berlin,Germany
+134,Demo Board Game Club 134,Schwabing,Munich,Germany
+135,Demo Board Game Club 135,Westminster,London,United Kingdom
+136,Demo Board Game Club 136,Westminster,London,United Kingdom
+137,Demo Board Game Club 137,Westminster,London,United Kingdom
+138,Demo Board Game Club 138,Westminster,London,United Kingdom
+139,Demo Board Game Club 139,Camden,London,United Kingdom
+140,Demo Board Game Club 140,City Centre,Manchester,United Kingdom
+141,Demo Board Game Club 141,City Centre,Manchester,United Kingdom
+142,Demo Board Game Club 142,Camden,London,United Kingdom
+143,Demo Board Game Club 143,Camden,London,United Kingdom
+144,Demo Board Game Club 144,Camden,London,United Kingdom
+145,Demo Board Game Club 145,Westminster,London,United Kingdom
+146,Demo Board Game Club 146,Camden,London,United Kingdom
+147,Demo Board Game Club 147,City Centre,Manchester,United Kingdom
+148,Demo Board Game Club 148,City Centre,Manchester,United Kingdom
+149,Demo Board Game Club 149,City Centre,Manchester,United Kingdom
+150,Demo Board Game Club 150,City Centre,Manchester,United Kingdom
+151,Demo Board Game Club 151,City Centre,Manchester,United Kingdom
+152,Demo Board Game Club 152,City Centre,Manchester,United Kingdom
+153,Demo Board Game Club 153,Camden,London,United Kingdom
+154,Demo Board Game Club 154,Westminster,London,United Kingdom
+155,Demo Board Game Club 155,Shinjuku,Tokyo,Japan
+156,Demo Board Game Club 156,Shinjuku,Tokyo,Japan
+157,Demo Board Game Club 157,Shinjuku,Tokyo,Japan
+158,Demo Board Game Club 158,Shibuya,Tokyo,Japan
+159,Demo Board Game Club 159,Shinjuku,Tokyo,Japan
+160,Demo Board Game Club 160,Chuo,Osaka,Japan
+161,Demo Board Game Club 161,Chuo,Osaka,Japan
+162,Demo Board Game Club 162,Kita,Osaka,Japan
+163,Demo Board Game Club 163,Shinjuku,Tokyo,Japan
+164,Demo Board Game Club 164,Kita,Osaka,Japan
+165,Demo Board Game Club 165,Kita,Osaka,Japan
+166,Demo Board Game Club 166,Chuo,Osaka,Japan
+167,Demo Board Game Club 167,Shinjuku,Tokyo,Japan
+168,Demo Board Game Club 168,Kita,Osaka,Japan
+169,Demo Board Game Club 169,Shinjuku,Tokyo,Japan
+170,Demo Board Game Club 170,Kita,Osaka,Japan
+171,Demo Board Game Club 171,11th arrondissement,Paris,France
+172,Demo Board Game Club 172,Part-Dieu,Lyon,France
+173,Demo Board Game Club 173,5th arrondissement,Paris,France
+174,Demo Board Game Club 174,11th arrondissement,Paris,France
+175,Demo Board Game Club 175,5th arrondissement,Paris,France
+176,Demo Board Game Club 176,11th arrondissement,Paris,France
+177,Demo Board Game Club 177,5th arrondissement,Paris,France
+178,Demo Board Game Club 178,5th arrondissement,Paris,France
+179,Demo Board Game Club 179,11th arrondissement,Paris,France
+180,Demo Board Game Club 180,11th arrondissement,Paris,France
+181,Demo Board Game Club 181,Part-Dieu,Lyon,France
+182,Demo Board Game Club 182,5th arrondissement,Paris,France
+183,Demo Board Game Club 183,Downtown,Toronto,Canada
+184,Demo Board Game Club 184,North York,Toronto,Canada
+185,Demo Board Game Club 185,Downtown,Toronto,Canada
+186,Demo Board Game Club 186,Kitsilano,Vancouver,Canada
+187,Demo Board Game Club 187,Downtown,Toronto,Canada
+188,Demo Board Game Club 188,Downtown,Toronto,Canada
+189,Demo Board Game Club 189,Downtown,Toronto,Canada
+190,Demo Board Game Club 190,North York,Toronto,Canada
+191,Demo Board Game Club 191,Downtown,Toronto,Canada
+192,Demo Board Game Club 192,Downtown,Vancouver,Canada
+193,Demo Board Game Club 193,Newtown,Sydney,Australia
+194,Demo Board Game Club 194,CBD,Sydney,Australia
+195,Demo Board Game Club 195,Newtown,Sydney,Australia
+196,Demo Board Game Club 196,CBD,Sydney,Australia
+197,Demo Board Game Club 197,Carlton,Melbourne,Australia
+198,Demo Board Game Club 198,Newtown,Sydney,Australia
+199,Demo Board Game Club 199,Carlton,Melbourne,Australia
+200,Demo Board Game Club 200,Carlton,Melbourne,Australia

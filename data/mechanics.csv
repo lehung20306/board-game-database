@@ -1,0 +1,183 @@
+mechanic_id,mechanic_name
+1,Alliances
+2,Area Majority / Influence
+3,Auction/Bidding
+4,Dice Rolling
+5,Hand Management
+6,Simultaneous Action Selection
+7,Trick-taking
+8,Hexagon Grid
+9,Once-Per-Game Abilities
+10,Set Collection
+11,Tile Placement
+12,Action Points
+13,Investment
+14,Market
+15,Square Grid
+16,Stock Holding
+17,Victory Points as a Resource
+18,Enclosure
+19,Pattern Building
+20,Pattern Recognition
+21,Modular Board
+22,Card Drafting
+23,Network and Route Building
+24,Point to Point Movement
+25,Melding and Splaying
+26,Negotiation
+27,Trading
+28,Auction: Once Around
+29,Closed Economy Auction
+30,Constrained Bidding
+31,Push Your Luck
+32,Income
+33,Race
+34,Random Production
+35,Variable Set-up
+36,Roll / Spin and Move
+37,Variable Player Powers
+38,Action Queue
+39,Bias
+40,Grid Movement
+41,Lose a Turn
+42,Programmed Movement
+43,Scenario / Mission / Campaign Game
+44,Voting
+45,Events
+46,Paper-and-Pencil
+47,Player Elimination
+48,Role Playing
+49,Movement Points
+50,Simulation
+51,Variable Phase Order
+52,Area Movement
+53,Commodity Speculation
+54,Cooperative Game
+55,Connections
+56,Highest-Lowest Scoring
+57,Betting and Bluffing
+58,Multiple-Lot Auction
+59,Memory
+60,Score-and-Reset Game
+61,Layering
+62,Map Addition
+63,Secret Unit Deployment
+64,Increase Value of Unchosen Resources
+65,Ratio / Combat Results Table
+66,Turn Order: Progressive
+67,Take That
+68,Team-Based Game
+69,Campaign / Battle Card Driven
+70,Tech Trees / Tech Tracks
+71,Turn Order: Stat-Based
+72,Auction: Dutch
+73,Player Judge
+74,Chit-Pull System
+75,Three Dimensional Movement
+76,Action Drafting
+77,Minimap Resolution
+78,Stat Check Resolution
+79,Action Timer
+80,Pick-up and Deliver
+81,Auction: English
+82,Auction: Sealed Bid
+83,Auction: Turn Order Until Pass
+84,Rock-Paper-Scissors
+85,Map Deformation
+86,Bingo
+87,Crayon Rail System
+88,Multiple Maps
+89,Hot Potato
+90,Deduction
+91,Hidden Roles
+92,Flicking
+93,Line Drawing
+94,Tug of War
+95,Pattern Movement
+96,Static Capture
+97,Selection Order Bid
+98,Chaining
+99,Ladder Climbing
+100,Predictive Bid
+101,Solo / Solitaire Game
+102,Line of Sight
+103,Critical Hits and Failures
+104,Interrupts
+105,Zone of Control
+106,Bribery
+107,End Game Bonuses
+108,Measurement Movement
+109,Map Reduction
+110,Real-Time
+111,Resource to Move
+112,Mancala
+113,Ownership
+114,Kill Steal
+115,Hidden Movement
+116,Track Movement
+117,Deck Construction
+118,Drafting
+119,Turn Order: Role Order
+120,Turn Order: Auction
+121,Prisoner's Dilemma
+122,Worker Placement
+123,Hidden Victory Points
+124,Movement Template
+125,Slide/Push
+126,Auction: Dexterity
+127,Targeted Clues
+128,Command Cards
+129,Turn Order: Claim Action
+130,Grid Coverage
+131,Relative Movement
+132,Action/Event
+133,Card Play Conflict Resolution
+134,"I Cut, You Choose"
+135,Die Icon Resolution
+136,Turn Order: Random
+137,Elapsed Real Time Ending
+138,Advantage Token
+139,Area-Impulse
+140,Storytelling
+141,Catch the Leader
+142,Acting
+143,Singing
+144,Stacking and Balancing
+145,Roles with Asymmetric Information
+146,Traitor Game
+147,Moving Multiple Units
+148,Communication Limits
+149,Time Track
+150,Speed Matching
+151,Cube Tower
+152,Re-rolling and Locking
+153,Impulse Movement
+154,Loans
+155,Delayed Purchase
+156,Semi-Cooperative Game
+157,"Deck, Bag, and Pool Building"
+158,Move Through Deck
+159,Single Loser Game
+160,Matching
+161,Sudden Death Ending
+162,Induction
+163,Physical Removal
+164,Narrative Choice / Paragraph
+165,Pieces as Map
+166,Follow
+167,Finale Ending
+168,Auction: Fixed Placement
+169,Order Counters
+170,Different Dice Movement
+171,Contracts
+172,King of the Hill
+173,Action Retrieval
+174,Turn Order: Pass Order
+175,Force Commitment
+176,Rondel
+177,"Worker Placement, Different Worker Types"
+178,Worker Placement with Dice Workers
+179,Automatic Resource Growth
+180,Auction: Dutch Priority
+181,Legacy Game
+182,Passed Action Token
