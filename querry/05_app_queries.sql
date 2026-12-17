@@ -17,16 +17,14 @@ SELECT g.game_id, g.name, g.image_url, g.min_players, g.max_players,
        g.play_time, g.min_age, g.complexity_weight,
        g.external_avg_rating, g.avg_rating, g.total_votes
 FROM games g
+JOIN game_category gc ON gc.game_id = g.game_id
+JOIN categories c ON c.category_id = gc.category_id
 WHERE 4 BETWEEN g.min_players AND g.max_players
   AND g.play_time <= 90
   AND g.complexity_weight <= 3
   AND g.min_age <= 12
-  AND EXISTS (
-      SELECT 1 FROM game_category gc
-      JOIN categories c ON c.category_id = gc.category_id
-      WHERE gc.game_id = g.game_id
-        AND c.category_name = 'Strategy' AND c.category_type = 'broad'
-  )
+  AND c.category_name = 'Strategy'
+  AND c.category_type = 'broad'
   AND NOT EXISTS (
       SELECT 1 FROM game_expansion ge WHERE ge.expansion_id = g.game_id
   )

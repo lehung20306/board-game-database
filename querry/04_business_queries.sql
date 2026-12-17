@@ -6,7 +6,7 @@ SELECT g.game_id, g.name, p.name AS publisher,
 FROM games g
 JOIN publishers p ON p.publisher_id = g.publisher_id
 WHERE g.name ILIKE '%Catan%'
-ORDER BY CASE WHEN LOWER(g.name) = LOWER('Catan') THEN 0 ELSE 1 END,
+ORDER BY (g.name ILIKE 'Catan') DESC,
          g.external_total_votes DESC NULLS LAST, g.game_id
 LIMIT 50;
 
@@ -31,14 +31,13 @@ SELECT g.game_id, g.name, COUNT(*) AS review_count,
        ROUND(AVG(r.rating), 3) AS mean_rating
 FROM games g
 JOIN reviews r ON r.game_id = g.game_id
-GROUP BY g.game_id, g.name
+GROUP BY g.game_id
 HAVING COUNT(*) >= 30
 ORDER BY mean_rating DESC, review_count DESC, g.game_id
 LIMIT 10;
 
 -- Q09. Find all descendants of a game searched by exact name.
--- The root ID distinguishes games that share a name.
--- UNION (not UNION ALL) avoids repeatedly visiting the same game ID.
+-- UNION prevents repeated visits; root_game_id identifies the base game.
 WITH RECURSIVE expansion_tree(root_game_id, game_id) AS (
     SELECT b.game_id, ge.expansion_id
     FROM games b
@@ -93,7 +92,7 @@ AND NOT EXISTS (
     SELECT 1 FROM reviews r
     WHERE r.user_id = 1 AND r.game_id = g.game_id
 )
-GROUP BY g.game_id, g.name, g.external_avg_rating
+GROUP BY g.game_id
 ORDER BY preference_score DESC, g.external_avg_rating DESC NULLS LAST, g.game_id
 LIMIT 20;
 

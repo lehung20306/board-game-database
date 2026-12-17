@@ -35,10 +35,10 @@ AS $$
           SELECT 1 FROM game_expansion ge WHERE ge.expansion_id = g.game_id
       )
     ORDER BY g.external_avg_rating DESC NULLS LAST, g.total_votes DESC, g.game_id
-    LIMIT GREATEST(0, LEAST(COALESCE(p_limit, 20), 100));
+    LIMIT COALESCE(p_limit, 20);
 $$;
 
--- F02: Social recommendation (Q14).
+-- F02: Social recommendation.
 -- Find unowned games rated >= 8 by at least one followed user.
 CREATE OR REPLACE FUNCTION recommend_social_games(
     p_user_id integer,
@@ -62,10 +62,10 @@ AS $$
         WHERE uc.user_id = p_user_id AND uc.game_id = g.game_id
     )
     ORDER BY g.external_avg_rating DESC NULLS LAST, g.game_id
-    LIMIT GREATEST(0, LEAST(COALESCE(p_limit, 20), 100));
+    LIMIT COALESCE(p_limit, 20);
 $$;
 
--- F03: Personalized recommendation (Q15) with a Q12-style fallback.
+-- F03: Personalized recommendation (Q15) with a rating-based fallback.
 -- Each highly rated game adds one point to each of its broad categories.
 -- Candidate score = sum of weights for matching categories.
 -- Exclude owned AND already-reviewed games in both branches.
@@ -82,8 +82,9 @@ RETURNS TABLE (
 LANGUAGE plpgsql STABLE
 AS $$
 BEGIN
+    -- Unknown users receive an empty result.
     IF NOT EXISTS (SELECT 1 FROM users u WHERE u.user_id = p_user_id) THEN
-        RAISE EXCEPTION 'Unknown user ID: %', p_user_id;
+        RETURN;
     END IF;
 
     RETURN QUERY
@@ -109,10 +110,10 @@ BEGIN
         SELECT 1 FROM reviews r
         WHERE r.user_id = p_user_id AND r.game_id = g.game_id
     )
-    GROUP BY g.game_id, g.name, g.external_avg_rating
+    GROUP BY g.game_id
     ORDER BY SUM(p.preference_weight) DESC,
              g.external_avg_rating DESC NULLS LAST, g.game_id
-    LIMIT GREATEST(0, LEAST(COALESCE(p_limit, 20), 100));
+    LIMIT COALESCE(p_limit, 20);
 
     -- FOUND is false when the preceding RETURN QUERY produced no rows.
     IF NOT FOUND THEN
@@ -130,12 +131,12 @@ BEGIN
               WHERE r.user_id = p_user_id AND r.game_id = g.game_id
           )
         ORDER BY g.external_avg_rating DESC, g.game_id
-        LIMIT GREATEST(0, LEAST(COALESCE(p_limit, 20), 100));
+        LIMIT COALESCE(p_limit, 20);
     END IF;
 END;
 $$;
 
--- F04: Location recommendation (Q16).
+-- F04: Location recommendation.
 -- Game ID is selected after searching; country and city come from A11.
 -- NULL district includes all districts. Zero-session locations remain visible.
 -- Historical session counts do not establish current availability.
@@ -160,9 +161,9 @@ AS $$
     WHERE l.country = p_country AND l.city = p_city
       AND (p_district IS NULL OR l.district = p_district)
       AND EXISTS (SELECT 1 FROM games g WHERE g.game_id = p_game_id)
-    GROUP BY l.location_id, l.name, l.district, l.city, l.country
+    GROUP BY l.location_id
     ORDER BY COUNT(ps.play_id) DESC, l.location_id
-    LIMIT GREATEST(0, LEAST(COALESCE(p_limit, 10), 100));
+    LIMIT COALESCE(p_limit, 10);
 $$;
 
 COMMIT;
