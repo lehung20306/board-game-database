@@ -70,13 +70,12 @@ ORDER BY uw.priority DESC, g.external_avg_rating DESC NULLS LAST, g.game_id;
 
 -- Q15. Personalized recommendations based on the user's highly rated categories.
 -- The app calls recommend_personal_games() (F03) for cold-start fallback.
--- Score = sum of positive-review counts across matching broad categories.
+-- Score = sum of positive-review counts across matching categories.
 WITH preferences AS (
     SELECT gc.category_id, COUNT(*) AS preference_weight
     FROM reviews r
     JOIN game_category gc ON gc.game_id = r.game_id
-    JOIN categories c ON c.category_id = gc.category_id
-    WHERE r.user_id = 1 AND r.rating >= 8 AND c.category_type = 'broad'
+    WHERE r.user_id = 1 AND r.rating >= 8
     GROUP BY gc.category_id
 )
 SELECT g.game_id, g.name, SUM(p.preference_weight) AS preference_score,
@@ -106,7 +105,7 @@ JOIN locations l ON l.location_id = ps.location_id
 WHERE sp.user_id = 1
 ORDER BY ps.play_date DESC, ps.play_id DESC;
 
--- Q19. Rank the top three distinct community rating levels in each broad category.
+-- Q19. Rank the top three distinct community rating levels in each category.
 -- Equal ratings share the same DENSE_RANK and may produce more than three games.
 WITH ranked_games AS (
     SELECT c.category_id, c.category_name, g.game_id, g.name,
@@ -117,7 +116,7 @@ WITH ranked_games AS (
     FROM categories c
     JOIN game_category gc ON gc.category_id = c.category_id
     JOIN games g ON g.game_id = gc.game_id
-    WHERE c.category_type = 'broad' AND g.total_votes >= 30
+    WHERE g.total_votes >= 30
 )
 SELECT category_name, category_rank, game_id, name, avg_rating, total_votes
 FROM ranked_games

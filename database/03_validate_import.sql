@@ -1,4 +1,3 @@
--- Run in pgAdmin Query Tool after import.
 -- Compare actual counts with the supplied dataset.
 WITH counts AS (
     SELECT 'publishers' AS table_name, COUNT(*) AS actual_rows, 1819 AS expected_rows FROM public.publishers
@@ -17,13 +16,13 @@ WITH counts AS (
     UNION ALL
     SELECT 'themes' AS table_name, COUNT(*) AS actual_rows, 787 AS expected_rows FROM public.themes
     UNION ALL
-    SELECT 'categories' AS table_name, COUNT(*) AS actual_rows, 103 AS expected_rows FROM public.categories
+    SELECT 'categories' AS table_name, COUNT(*) AS actual_rows, 102 AS expected_rows FROM public.categories
     UNION ALL
     SELECT 'game_mechanic' AS table_name, COUNT(*) AS actual_rows, 35092 AS expected_rows FROM public.game_mechanic
     UNION ALL
     SELECT 'game_theme' AS table_name, COUNT(*) AS actual_rows, 17957 AS expected_rows FROM public.game_theme
     UNION ALL
-    SELECT 'game_category' AS table_name, COUNT(*) AS actual_rows, 41420 AS expected_rows FROM public.game_category
+    SELECT 'game_category' AS table_name, COUNT(*) AS actual_rows, 40112 AS expected_rows FROM public.game_category
     UNION ALL
     SELECT 'game_expansion' AS table_name, COUNT(*) AS actual_rows, 122 AS expected_rows FROM public.game_expansion
     UNION ALL

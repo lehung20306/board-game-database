@@ -1,6 +1,7 @@
 \set ON_ERROR_STOP on
 BEGIN;
 
+-- Import CSV files.
 \copy public.publishers (publisher_id, name) FROM 'data/publishers.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
 \copy public.designers (designer_id, name) FROM 'data/designers.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
 \copy public.artists (artist_id, name) FROM 'data/artists.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
@@ -9,7 +10,7 @@ BEGIN;
 \copy public.games (game_id, publisher_id, name, year_published, min_players, max_players, play_time, min_age, complexity_weight, image_url, external_avg_rating, external_total_votes, avg_rating, total_votes) FROM 'data/games.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
 \copy public.mechanics (mechanic_id, mechanic_name) FROM 'data/mechanics.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
 \copy public.themes (theme_id, theme_name) FROM 'data/themes.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
-\copy public.categories (category_id, category_name, category_type) FROM 'data/categories.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy public.categories (category_id, category_name) FROM 'data/categories.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
 \copy public.game_mechanic (game_id, mechanic_id) FROM 'data/game_mechanic.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
 \copy public.game_theme (game_id, theme_id) FROM 'data/game_theme.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
 \copy public.game_category (game_id, category_id) FROM 'data/game_category.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')

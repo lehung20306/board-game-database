@@ -6,9 +6,9 @@ ORDER BY username, user_id
 LIMIT 50;
 
 -- A02. Populate category filter options.
-SELECT category_id, category_name, category_type
+SELECT category_id, category_name
 FROM categories
-ORDER BY category_type, category_name, category_id;
+ORDER BY category_name, category_id;
 
 -- A03. Browse games with combined filters (example: four players, Strategy,
 -- maximum 90 minutes, complexity <= 3, minimum player age = 12).
@@ -24,7 +24,6 @@ WHERE 4 BETWEEN g.min_players AND g.max_players
   AND g.complexity_weight <= 3
   AND g.min_age <= 12
   AND c.category_name = 'Strategy'
-  AND c.category_type = 'broad'
   AND NOT EXISTS (
       SELECT 1 FROM game_expansion ge WHERE ge.expansion_id = g.game_id
   )
@@ -50,7 +49,7 @@ SELECT 'Theme', t.theme_name
 FROM game_theme gt JOIN themes t ON t.theme_id = gt.theme_id
 WHERE gt.game_id = 13
 UNION ALL
-SELECT 'Category (' || c.category_type || ')', c.category_name
+SELECT 'Category', c.category_name
 FROM game_category gc JOIN categories c ON c.category_id = gc.category_id
 WHERE gc.game_id = 13
 UNION ALL
@@ -125,12 +124,3 @@ SELECT (SELECT COUNT(*) FROM games) AS games,
        (SELECT COUNT(*) FROM users) AS users,
        (SELECT COUNT(*) FROM reviews) AS reviews,
        (SELECT COUNT(*) FROM play_sessions) AS play_sessions;
-
--- Future write operations (not executed in this file):
--- Review: INSERT, UPDATE rating/comment, DELETE; rating trigger required.
--- Collection: INSERT, DELETE; wishlist cleanup trigger required.
--- Wishlist: INSERT, UPDATE priority, DELETE; ownership rule required.
--- Follow: INSERT, DELETE; use selected follower and following IDs.
--- Play session: CALL the session creation procedure with the selected game,
--- location, date, duration and participants after validation is implemented.
--- Do not update games.avg_rating or games.total_votes directly in the app.

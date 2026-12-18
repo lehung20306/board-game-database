@@ -66,7 +66,7 @@ AS $$
 $$;
 
 -- F03: Personalized recommendation (Q15) with a rating-based fallback.
--- Each highly rated game adds one point to each of its broad categories.
+-- Each highly rated game adds one point to each of its categories.
 -- Candidate score = sum of weights for matching categories.
 -- Exclude owned AND already-reviewed games in both branches.
 -- If no personalized candidates exist, use external ratings >= 7.5.
@@ -92,9 +92,7 @@ BEGIN
         SELECT gc.category_id, COUNT(*) AS preference_weight
         FROM reviews r
         JOIN game_category gc ON gc.game_id = r.game_id
-        JOIN categories c ON c.category_id = gc.category_id
         WHERE r.user_id = p_user_id AND r.rating >= 8
-          AND c.category_type = 'broad'
         GROUP BY gc.category_id
     )
     SELECT g.game_id, g.name, SUM(p.preference_weight),
