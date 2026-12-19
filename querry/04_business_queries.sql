@@ -36,23 +36,17 @@ HAVING COUNT(*) >= 30
 ORDER BY mean_rating DESC, review_count DESC, g.game_id
 LIMIT 10;
 
--- Q09. Find all descendants of a game searched by exact name.
--- UNION prevents repeated visits; root_game_id identifies the base game.
-WITH RECURSIVE expansion_tree(root_game_id, game_id) AS (
-    SELECT b.game_id, ge.expansion_id
-    FROM games b
-    JOIN game_expansion ge ON ge.base_game_id = b.game_id
-    WHERE b.name ILIKE 'Catan'
-    UNION
-    SELECT et.root_game_id, ge.expansion_id
-    FROM game_expansion ge
-    JOIN expansion_tree et ON et.game_id = ge.base_game_id
-)
-SELECT et.root_game_id, g.game_id, g.name, g.year_published
-FROM expansion_tree et
-JOIN games g ON g.game_id = et.game_id
-WHERE et.root_game_id <> g.game_id
-ORDER BY et.root_game_id, g.year_published NULLS LAST, g.game_id;
+-- Q09. Find all direct expansions of a game.
+SELECT b.game_id AS base_game_id,
+       b.name AS base_game_name,
+       e.game_id AS expansion_id,
+       e.name AS expansion_name,
+       e.year_published
+FROM games b
+JOIN game_expansion ge ON ge.base_game_id = b.game_id
+JOIN games e ON e.game_id = ge.expansion_id
+WHERE b.name ILIKE 'Catan'
+ORDER BY e.year_published, e.game_id;
 
 -- Q10. Show the selected user's owned games.
 SELECT g.game_id, g.name, uc.purchase_date, g.avg_rating

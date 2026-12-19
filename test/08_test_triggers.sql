@@ -58,20 +58,5 @@ SELECT *
 FROM user_wishlist
 WHERE user_id = 1 AND game_id = 13;
 
--- TR04. Catan: Seafarers (325) is already an expansion of Catan (13).
-SELECT expansion_id, base_game_id
-FROM game_expansion
-WHERE expansion_id = 325;
-
--- Reverse the relationship: expect zero inserted rows.
-INSERT INTO game_expansion (expansion_id, base_game_id)
-VALUES (13, 325)
-RETURNING *;
-
-SELECT expansion_id, base_game_id
-FROM game_expansion
-WHERE expansion_id IN (13, 325)
-ORDER BY expansion_id;
-
 -- Discard all demo changes.
 ROLLBACK;

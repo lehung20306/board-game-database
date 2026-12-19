@@ -78,43 +78,4 @@ BEFORE INSERT OR UPDATE ON user_wishlist
 FOR EACH ROW
 EXECUTE FUNCTION prevent_owned_game_in_wishlist();
 
--- TR04. Prevent circular expansion relationships.
-CREATE OR REPLACE FUNCTION prevent_expansion_cycle()
-RETURNS trigger
-LANGUAGE plpgsql
-AS $$
-DECLARE
-    v_old_expansion_id integer;
-BEGIN
-    -- Exclude the relationship being replaced on UPDATE.
-    IF TG_OP = 'UPDATE' THEN
-        v_old_expansion_id := OLD.expansion_id;
-    END IF;
-
-    IF EXISTS (
-        WITH RECURSIVE ancestors(game_id) AS (
-            SELECT NEW.base_game_id
-            UNION
-            SELECT ge.base_game_id
-            FROM game_expansion ge
-            JOIN ancestors a ON ge.expansion_id = a.game_id
-            WHERE v_old_expansion_id IS NULL
-               OR ge.expansion_id != v_old_expansion_id
-        )
-        SELECT 1
-        FROM ancestors
-        WHERE game_id = NEW.expansion_id
-    ) THEN
-        RETURN NULL;
-    END IF;
-
-    RETURN NEW;
-END;
-$$;
-
-CREATE OR REPLACE TRIGGER trg_prevent_expansion_cycle
-BEFORE INSERT OR UPDATE ON game_expansion
-FOR EACH ROW
-EXECUTE FUNCTION prevent_expansion_cycle();
-
 COMMIT;
