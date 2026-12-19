@@ -5,7 +5,7 @@ CREATE OR REPLACE PROCEDURE create_play_session(
     p_play_date date,
     p_duration_minutes integer,
     p_user_ids integer[],
-    OUT p_play_id integer DEFAULT NULL
+    OUT p_play_id integer
 )
 LANGUAGE plpgsql
 AS $$
